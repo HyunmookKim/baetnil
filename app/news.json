@@ -1,7 +1,177 @@
 {
- "updated": "2026-11-26T03:15:52.483Z",
- "candidates": 94,
+ "updated": "2026-11-30T02:17:04.478Z",
+ "candidates": 84,
  "items": [
+  {
+   "title": "Sail Melbourne delivers challenging week",
+   "t_ko": "세일 멜버른 레가타: 호주 선수단 도전적 풍랑 테스트",
+   "s_ko": "약한 바람부터 가파른 파도, 거친 돌풍까지 다양한 기상으로 호주 세일링팀과 국제 선수들에게 도움이 되는 도전 환경 제공.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/301935/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-30T01:55:30.000Z"
+  },
+  {
+   "title": "SailGP Sweden wins sixth season",
+   "t_ko": "2026 SailGP 시즌 6 그랜드 파이널: 스웨덴 아르테미스 레이싱 미화 2백만 달러 우승",
+   "s_ko": "스웨덴 아르테미스 레이싱이 아부다비에서 열린 2026 SailGP 시즌 6 최종전 \"그랜드 파이널\"에서 우승, 미화 2백만 달러 상금과 시즌 챔피언십 타이틀 획득.\n신생팀 아르테미스는 호주 본즈 플라잉 루스와 스페인 로스 가요스를 제치고 첫 시즌만에 대회 최고상 달성.",
+   "cat": "레이스",
+   "link": "https://www.sailingscuttlebutt.com/2026/11/29/sailgp-sweden-wins-sixth-season/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-11-29T21:13:48.000Z"
+  },
+  {
+   "title": "Hong Kong Dragon Worlds overall",
+   "t_ko": "홍콩 드래곤 월드: 앤디 비즈워스 4번째 우승 (강풍 결승전)",
+   "s_ko": "defending champion 앤디 비즈워스가 홍콩 드래곤 월드에서 4번째 드래곤 클래스 세계 챔피언십 타이틀 방어, 나인핀 그룹 해역에서 고풍속 결승전 치름.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/301929/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-29T20:44:00.000Z"
+  },
+  {
+   "title": "Emirates GBR Podium Finish in Abu Dhabi",
+   "t_ko": "2026 SailGP 아부다비: 에미레이츠 GBR 3위 입상",
+   "s_ko": "에미레이츠 GBR이 2026 SailGP 시즌 아부다비 경기에서 3위 입상, 6월 뉴욕 대회 이후 처음으로 이벤트 파이널 진출.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/301927/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-29T15:02:41.000Z"
+  },
+  {
+   "title": "18ft Skiff NSW Championship Races 2 and 3",
+   "t_ko": "18피트 스키프 NSW 챔피언십: 얀두와 발메인 팀 2연승",
+   "s_ko": "시드니 항에서 열린 NSW 챔피언십 2, 3레이스에서 디펜딩 챔피언 얀두 팀과 호주 현재 타이틀 보유 발메인 팀이 각각 한 경주씩 승리.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/301922/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-29T09:17:00.000Z"
+  },
+  {
+   "title": "Sydney Short Ocean Racing Championship overall",
+   "t_ko": "시드니 쇼트 오션레이싱 챔피언십: 홍콩 보우 아이디얼 1부 우승",
+   "s_ko": "2일간의 연안 외해 경주 후, 홍콩 소속 보우 아이디얼이 디비전 1 종합 우승, 오거나이즈드 카오스가 디비전 2 종합 우승.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/301919/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-29T07:59:00.000Z"
+  },
+  {
+   "title": "Black Friday Special from PredictWind",
+   "t_ko": "해양기상 프리딕트윈드 블랙프라이데이 프로모션",
+   "s_ko": "해양 기상 예보 서비스 프리딕트윈드가 신제품 하드웨어 데이터허브 프로에 대해 블랙프라이데이·사이버먼데이 기간 미화 200달러 할인 제공.",
+   "cat": "장비",
+   "link": "https://www.sail-world.com/news/301916/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-29T05:05:00.000Z"
+  },
+  {
+   "title": "Banque добрался до дома",
+   "t_ko": "울팀 맥시 트리마란 뱅크 포뮬레르 XI 해상 견인 작전",
+   "s_ko": "Route du Rhum 레이스 중 11월 4일 뒤집힌 아르멜 르클레의 울팀급 트리마란이 마스트를 잃고 바다에 떠있던 상태였음.\n구조 모터 트리마란 메리다호가 출동했지만, 거대한 울팀급 선박을 해상에서 복구하려면 손상 위험이 크고 악천후가 예상되어 견인 작전으로 변경.\n마스트 없는 뱅크 포뮬레르를 시속 2-3노트의 저속으로 적절한 크레인 설비가 있는 항구까지 견인하는 이례적 대형 작업 수행.",
+   "cat": "사고",
+   "link": "https://yachtrussia.com/news/2026/11/29/20261129-banque-dobralsya-do-doma.html",
+   "source": "Yacht Russia",
+   "lang": "en",
+   "date": "2026-11-29T00:00:00.000Z"
+  },
+  {
+   "title": "9th Portugal Grand Prix day 3",
+   "t_ko": "포르투갈 그랑프리 3일차: 약풍 속 경쟁 계속",
+   "s_ko": "6개 클래스 전체에서 약한 바람 조건, 포르투갈 팀이 2개 클래스 선도 중이며 여러 포디움 순위가 일요일 최종 경주 대기 중.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/301913/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-28T18:04:00.000Z"
+  },
+  {
+   "title": "Emirates GBR Back on Form in Abu Dhabi",
+   "t_ko": "2026 SailGP 아부다비: 에미레이츠 GBR 신전략가로 복귀",
+   "s_ko": "에미레이츠 GBR이 신임 전략가 제미마 라인즈 영입으로 아부다비 경기 첫날 플릿 경주에서 승리, 라인즈의 SailGP 첫 경기가 우승으로 기록됨.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/301914/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-28T17:07:00.000Z"
+  },
+  {
+   "title": "Swedes book a US$2 million Grand Final spot",
+   "t_ko": "2026 SailGP 아부다비 개막: 아르테미스 그랜드 파이널 진출",
+   "s_ko": "스웨덴 아르테미스 레이싱이 아부다비 개막 첫날 경극적 우승으로 미화 2백만 달러 그랜드 파이널 진출을 확정.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/301912/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-11-28T14:51:00.000Z"
+  },
+  {
+   "title": "1月、2月、島まわりヨットレース参加者のためのOSRクリニック開催",
+   "t_ko": "외해 특별규정(OSR) 카테고리3 클리닉 개최 - 도카이·요코하마 레이스 참가자 대상",
+   "s_ko": "일본세일링협회(JSAF) 외해안전위원회 강사가 외해 특별규정(OSR)을 설명하는 클리닉이 2027년 1월 16일 라구나마리나, 2월 23일 요코하마 베이사이드마리나에서 각각 개최된다.\n파얼레이스, 대도서 레이스 등 도서 주변 레이스에 적용되는 카테골리3의 이해도를 높이기 위한 강좌로, 좌학과 함께 실제 선박을 이용한 설명도 준비되어 있다.\n OSR 원문은 World Sailing 홈페이지에서 입수 가능하며, 일본어 번역본은 JSAF에서 구입할 수 있다.",
+   "cat": "산업",
+   "link": "https://bulkhead.jp/2026/11/119609/",
+   "source": "BULKHEAD JAPAN",
+   "lang": "ja",
+   "date": "2026-11-28T07:30:38.000Z"
+  },
+  {
+   "title": "Inside extraordinary life of Webb Chiles",
+   "t_ko": "웹 차일즈의 솔로 세계 항해 여정과 악천후 대응",
+   "s_ko": "77세에 여섯 번째 단독 세계 일주를 완성한 솔로 항해사 웹 차일즈가 무어 24 선박 개닛호로 55노트 돌풍, 괴파, 무풍 대역 등을 극복한 경험 공개.\n오른쪽 눈이 보이지 않는 시각장애 상태에서도 선체 복구 불가능한 상황, 콕핏 침수 위험 등을 판단하며 항해 수행.",
+   "cat": "항해술",
+   "link": "https://www.sailingscuttlebutt.com/2026/11/27/inside-extraordinary-life-of-webb-chiles/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-11-27T15:02:31.000Z"
+  },
+  {
+   "title": "Power fin sculling: an ingenious alternative to a dinghy outboard",
+   "t_ko": "딩기 보조 추진: 파워 핀 스컬링 활용법",
+   "s_ko": "8피트 볼저 님프 선박 크레이크에서 프랑스령 폴리네시아 라이바바에 항구 출입 시 파워 핀 스컬링 기법으로 노젓기를 간편하게 처리.\n전통 아웃보드 모터 대신 파워 핀 스컬링을 사용해 열대 보호 해역에서 안전하고 효율적인 조종 가능.",
+   "cat": "장비",
+   "link": "https://www.pbo.co.uk/expert-advice/power-fin-sculling-an-ingenious-alternative-to-a-dinghy-outboard-108177",
+   "source": "PBO",
+   "lang": "en",
+   "date": "2026-11-27T10:53:54.000Z"
+  },
+  {
+   "title": "卒業後もセーリングを！ 関東学連が初のセーラーマッチングイベント開催",
+   "t_ko": "관토 학생 요트 연맹, 첫 세일러 매칭 이벤트 개최 - 대학 졸업 앞둔 학생과 사회인 선수 연결",
+   "s_ko": "11월 14일 에노시마 요트하버에서 관동 학생 요트 연맹이 주최한 '본 보야주 칸토 2026' 이벤트에 약 40명의 학생과 23개 팀 약 40명의 사회인 세일러, 총 약 80명이 참석했다.\n 대학을 졸업하는 학생과 젊은 인재를 필요로 하는 사회인 세일러의 만남의 장을 제공하기 위해 학연이 처음 기획한 행사로, 키보트·딩기·외해·포뮬라카이트 등 다양한 분야의 세일러들이 한자리에 모였다.\n X-FLY, 일본 호비 클래스 협회, 일본 18 Footer 협회, SAMOA 등 4개 팀이 부스를 출전했으며, SAMOA·Char chan이 프레젠테이션을 진행했다.",
+   "cat": "산업",
+   "link": "https://bulkhead.jp/2026/11/119575/",
+   "source": "BULKHEAD JAPAN",
+   "lang": "ja",
+   "date": "2026-11-27T08:57:32.000Z"
+  },
+  {
+   "title": "Mike Golding on racing without a keel, rescuing Alex Thomson & sailing the wrong way round the world",
+   "t_ko": "마이크 골딩의 레이싱 경험담: 무용골 세일링과 남대양 구조 작전",
+   "s_ko": "마이크 골딩이 세계 일주 역방향 항해, 남대양에서 알렉스 톰슨 구조 등의 경험으로부터 얻은 레이싱 노하우 공개.",
+   "cat": "항해술",
+   "link": "https://www.pbo.co.uk/cruising/mike-golding-on-racing-without-a-keel-rescuing-alex-thomson-sailing-the-wrong-way-round-the-world-108348",
+   "source": "PBO",
+   "lang": "en",
+   "date": "2026-11-27T05:05:00.000Z"
+  },
+  {
+   "title": "Vendée Globe: The three turning points",
+   "t_ko": "2028 벤데글로브: 대향로 세 곳의 선회점과 해상 조건",
+   "s_ko": "2028년 단독 무기착 지구 일주 레이스인 벤데글로브에 최대 40명의 선수가 60피트 이모카로 참가 예정.\n경로는 희망봉, 르윈 곶, 혼 곶 세 개의 대향로를 경유하며, 각 지점이 대양 간 전환과 특유의 해상 조건을 의미함.\n특히 희망봉(남위 34°)은 대서양에서 인도양으로의 진입로로, 벵겔라 한류와 아굴라스 난류가 만나 단파 거친 파도 형성.",
+   "cat": "기타",
+   "link": "https://www.sailingscuttlebutt.com/2026/11/26/vendee-globe-the-three-turning-points/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-11-26T21:42:45.000Z"
+  },
   {
    "title": "Lasting impact extends beyond results",
    "t_ko": "2026 롤렉스 시드니 호바트 요트 레이스, 12월 26일 출항",
@@ -124,8 +294,8 @@
   },
   {
    "title": "五輪金メダリスト、ハンナ・ミルズが新生UAE SailGPチームを率いる",
-   "t_ko": "올림픽 금메달리스트 한나 밀스, UAE 세일GP 팀의 새 드라이버로 부임",
-   "s_ko": "11월 24일 올림픽 여자 세일링 최고 성적자인 한나 밀스가 영국 팀을 떠나 신설되는 UAE 세일GP 팀의 헬름 겸 팀 대표로 발탁됐다.\n2027년 1월 23~24일 홍콩에서 개최될 데뷔전 출전이 예정되어 있다.\n밀스는 2022년 대영제국훈장(OBE)을 받았으며 아테나 패스웨이 대표직과 여자 아메리카스컵 헬무직은 계속 맡는다.",
+   "t_ko": "올림픽 금메달리스트 한나 밀스, UAE SailGP 팀의 새 드라이버로 발탁",
+   "s_ko": "11월 24일 에미레이츠 GBR SailGP 팀은 470급 올림픽 금메달리스트 한나 밀스(OBE)가 팀을 떠나 새로 출범하는 UAE SailGP 팀의 드라이버 겸 팀 대표(프린시팔)로 취임한다고 발표했다.\n 밀스는 런던 올림픽 은메달, 리우·도쿄 올림픽 금메달을 획득했으며 세계 선수권 3회 우승 기록을 가진 여성 선수 중 올림픽 역사상 가장 성공한 선수로 불린다.\n UAE 팀의 데뷔 대회는 2027년 1월 23·24일 홍콩 대회로 예정되어 있으며, 밀스는 여성·젊은 세대 육성 프로젝트 아테나 패스웨이 대표직은 계속 유지할 예정이다.",
    "cat": "산업",
    "link": "https://bulkhead.jp/2026/11/119534/",
    "source": "BULKHEAD JAPAN",
@@ -173,204 +343,24 @@
    "date": "2026-11-24T16:16:09.000Z"
   },
   {
-   "title": "Naples to host 38th America's Cup in 2027",
-   "t_ko": "2027년 38회 America's Cup, 나폴리에서 개최",
-   "s_ko": "2027년 38회 America's Cup이 나폴리에서 개최될 것으로 확정되었다.\n이탈리아 시드니 총영사관이 호주 국립해양박물관에서 개최 도시 지정을 축하하는 행사를 개최했다.\n호주팀 Team Australia가 25년 이상 만에 경기에 복귀할 예정이다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/301777/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-11-22T22:43:00.000Z"
-  },
-  {
-   "title": "Youth Portugal Grand Prix day 1",
-   "t_ko": "제3회 Youth Portugal Grand Prix 1일차: Vilamoura에서 개최, 북동풍 가변 조건",
-   "s_ko": "포르투갈 Vilamoura에서 개최된 청소년 대회 개막일, 4개 함대 모두 경주를 완료했다.\n맑은 날씨, 약한 바람 속에서 북서~북동풍이 가변했다.\n향후 경주 일정 중 바람 변화에 대한 경주 관리자 대응이 주목된다.",
+   "title": "松永虎汰郎が優勝！葉山で開催、オプティミスト級全日本選手権成績",
+   "t_ko": "오프티미스트급 전일본 선수권 - 마츠나가 토라타로 우승, 90척 참전",
+   "s_ko": "11월 21~23일 카나가와현 하야마항에서 개최된 제58회 전일본 오프티미스트급 세일링 선수권에 전국에서 90척이 출전했으며, 초일은 높은 너울 속에서 2레이스를 실시했다.\n 2일차는 풍속 부족으로 레이스가 중지되었고, 최종일 북동풍 6~8노트 조건에서 2레이스가 진행되어 총 4레이스 성적으로 순위가 결정되었다.\n 우승은 마츠나가 토라타로(중앙구), 2위 나카무라 카이토(유메노시마), 여성 톱은 총합 4위 카메다 루이(쇼난)이다.",
    "cat": "레이스",
-   "link": "https://www.sail-world.com/news/301775/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-11-22T22:32:00.000Z"
-  },
-  {
-   "title": "Final Final: The TP52 that goes back to the Future",
-   "t_ko": "TP52 'Final Final': 차별화된 계통의 현대 경주정",
-   "s_ko": "TP52급 경주정 'Final Final'은 현대의 정교한 근해 경주 머신 계통과 다른 설계 방향을 대표한다.\n기존 TP52 진화 경로와 대비되는 설계 특성을 갖춘다.",
-   "cat": "장비",
-   "link": "https://www.sail-world.com/news/301771/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-11-22T18:02:19.000Z"
-  },
-  {
-   "title": "OK Dinghy SA State Championship overall",
-   "t_ko": "OK Dinghy SA 주(State) 챔피언십 2일차: 불안정한 바람으로 경주 중단",
-   "s_ko": "26/27 SA OK 디 State Championships 2일차에서 경주 위원 Malcolm Hughes가 모든 수단을 동원했으나 안정적인 바람을 확보하지 못해 오후 2시 30분에 경주를 중단했다.\n예보 가능성이 낮은 현지 미풍 조건에서 경주 운영의 어려움이 드러났다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/301772/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-11-22T13:37:00.000Z"
-  },
-  {
-   "title": "強風で3レース実施。ILCA全日本選手権2日目、各クラス首位争い",
-   "t_ko": "ILCA 전일본선수권 2일차: 강풍 속 3레이스 진행, 고등학생들의 치열한 경합",
-   "s_ko": "11월 22일 2일차 경기에서 20노트 근처까지 풍속 상승, 전복과 리타이어 다수 발생 속 3레이스 실시.\nILCA7에서 구로다 히로토가 연승으로 5레이스 중 2위를 컷하여 3연패에 한발 앞서감.\nILCA6 70척 중 가하라 겐키가 선두 유지, ILCA4에서 여성 선수 2인(아라이 가오루·아라이 카자나)이 1·2위 점유.",
-   "cat": "레이스",
-   "link": "https://bulkhead.jp/2026/11/119457/",
+   "link": "https://bulkhead.jp/2026/11/119503/",
    "source": "BULKHEAD JAPAN",
    "lang": "ja",
-   "date": "2026-11-22T13:26:45.000Z"
+   "date": "2026-11-23T23:29:49.000Z"
   },
   {
-   "title": "Ultim Banque Populaire XI returning to Lorient",
-   "t_ko": "105ft 트리마란 Ultim Banque Populaire XI, 대서양 중부 캡사이즈 후 로리앙으로 1300nm 예인",
-   "s_ko": "Route du Rhum 도중 중대서양에서 캡사이즈한 105ft 울팀급 트리마란이 프랑스 로리앙의 팀 베이스로 1300nm를 예인 중이다.\n선박의 복구 및 손상 평가가 진행될 예정이다.\n원양 경주 참가 시 극단적 기상 조건에서의 안전성과 선체 설계에 대한 고려가 필요함을 시사한다.",
-   "cat": "사고",
-   "link": "https://www.sail-world.com/news/301764/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-11-22T12:44:00.000Z"
-  },
-  {
-   "title": "WASZP now an official World Sailing Class",
-   "t_ko": "WASZP, 월드 세일링 공식 클래스 인정",
-   "s_ko": "World Sailing 위원회가 WASZP의 공식 클래스 지위를 2026년 11월 21일 승인했다.\n클래스는 2024년 12월 정식 신청 후 약 2년에 걸쳐 승인 절차를 완료했다.\n국제 규정 하에서 WASZP 대회의 공식성과 참가 자격이 강화된다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/301761/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-11-22T10:52:58.000Z"
-  },
-  {
-   "title": "18ft Skiff NSW Championship Race 1",
-   "t_ko": "18ft 스키프 NSW 챔피언십 1R: Yandoo, 중반 캡사이즈 후 1위",
-   "s_ko": "디펜딩 챔피언 Yandoo 팀(Jack Macartney, Fang Warren, Lewis Brake)이 경주 중반 캡사이즈했음에도 불구하고 1R을 제압했다.\n경주는 시드니 하버에서 북동풍 20노트, 돌풍 조건에서 진행되었다.\n캡사이즈 복구와 조기 재진입 능력이 최종 승리의 핵심 요소였다.",
-   "cat": "사고",
-   "link": "https://www.sail-world.com/news/301756/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-11-22T08:54:17.000Z"
-  },
-  {
-   "title": "冷たい西風が吹く西宮で開催、関西学生ヨット秋季選手権",
-   "t_ko": "관서학생 요트 추계선수권: 신팀 첫 대회, 최대 10노트 한냉풍 속 개최",
-   "s_ko": "11월 21~22일 효고현 신니시노미야 요트하버에서 관서학생 요트 추계선수권 개최.\n470급 43척, 스나이프급 50척 참가, 4학년 은퇴 후 신팀 첫 경기로 최대 10노트의 한냉한 서풍 조건.\n470급 유승은 유모토 신유/요코미조 다이, 스나이프급은 미우라 고토/다카모리 치카라로 모두 간사이가쿠인대 차지.",
+   "title": "光ILCA全日本、黒田浩渡が3連覇！加原弦季、荒井かおるが初優勝を飾る",
+   "t_ko": "미츠 ILCA 전일본 선수권 - 쿠로다 히로토 3연패, 가와라·아라이 첫 우승",
+   "s_ko": "11월 23일 야마구치현 미츠시에서 개최된 ILCA 전일본 선수권 최종일에서 남풍으로 풍속이 약해져 정오 30분에 레이스가 취소되어, 전일까지의 성적이 최종 결과가 되었다.\n ILCA7은 쿠로다 히로토가 3연패를 달성했고, ILCA6은 가와라 겐키, ILCA4는 아라이 카오루가 각각 첫 우승을 거머쥐었다.\n 쿠로다는 1월 브라질에서 개최되는 세계 선수권 골드플릿 진출을 다음 목표로 삼았으며, 가와라는 12월 유스월드컵 우승을 목표하고 있다.",
    "cat": "레이스",
-   "link": "https://bulkhead.jp/2026/11/119444/",
+   "link": "https://bulkhead.jp/2026/11/119476/",
    "source": "BULKHEAD JAPAN",
    "lang": "ja",
-   "date": "2026-11-22T08:41:44.000Z"
-  },
-  {
-   "title": "【パラオ】パラオの子どもたちが体験した伝統カヌーの世界",
-   "t_ko": "팔라우 아이들의 전통 카누 체험: 현지 세일링연맹 주관, 목재 카누 제작과 항해 프로그램",
-   "s_ko": "11월 13~14일 팔라우세일링연맹(PSA)이 주최한 전통카누 프로그램에서 초등학생·고등학생이 한 그루 통나무에서 선체를 깎고 팬다누스 잎을 엮어 돛을 제작.\n전통 카누는 타와 센터보드가 없어 일반 디딩이와 다른 조종 특성 경험.\n아메리크 초, 뮤운즈 초, 팔라우 고등학교 학생 참가로 태평양 세일링 문화 계승.",
-   "cat": "산업",
-   "link": "https://bulkhead.jp/2026/11/119426/",
-   "source": "BULKHEAD JAPAN",
-   "lang": "ja",
-   "date": "2026-11-22T07:26:02.000Z"
-  },
-  {
-   "title": "Who is junior sailing actually for?",
-   "t_ko": "청소년 세일링의 목적과 구조에 대한 비판적 검토",
-   "s_ko": "영국 코칭 전문가는 청소년 경주 체계가 아이들의 즐거움보다 올림픽 선수 발굴에 중점을 두고 있다고 지적한다.\n스포츠 의학 리뷰에 따르면 청소년 성적은 성인 올림픽 성적 편차의 2.2%만 설명한다.\n선주의 자녀가 세일링을 배울 때 프로그램 선택 기준을 재검토할 필요가 있다.",
-   "cat": "산업",
-   "link": "https://www.sailingscuttlebutt.com/2026/11/21/who-is-junior-sailing-actually-for/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-11-22T00:20:35.000Z"
-  },
-  {
-   "title": "全国から116艇が集結。山口・光で5年ぶりにILCA全日本選手権開幕",
-   "t_ko": "116척 출전한 ILCA 전일본선수권, 5년 만에 야마구치 광시에서 개막",
-   "s_ko": "11월 21일 야마구치현 광시에서 ILCA 전일본선수권이 개막했으며, ILCA4 19척, ILCA6 70척, ILCA7 27척 등 총 116척이 출전했다.\n광시에서의 전일본 개최는 2021년 이후 5년 만이며, 10대부터 80대까지 폭넓은 세대의 선수들이 참가했다.\n초일은 불안정한 풍향으로 인한 긴 대기 끝에 2레이스를 실시했으며, ILCA6에서는 고교생들 간의 경쟁이 주목받고 있다.",
-   "cat": "레이스",
-   "link": "https://bulkhead.jp/2026/11/119400/",
-   "source": "BULKHEAD JAPAN",
-   "lang": "ja",
-   "date": "2026-11-21T11:08:03.000Z"
-  },
-  {
-   "title": "A humbling stint on the foredeck",
-   "t_ko": "항해술 칼럼: 선미 담당자의 선수 전환 경험",
-   "s_ko": "주로 선미(드라이버, 메인 트리머, 택티셔)에서 근무하는 선수가 선수(보우) 담당자로 복귀한 경험을 기술한다.\n25노트 돌풍 30노트 조건에서 대칭 스피네이커를 호이스트하며 선수 갑판 작업의 물리적·심리적 부담을 직면했다.\n선부(보우) 경험 회귀는 전체 팀 역량 향상과 역할별 이해도를 높인다.",
-   "cat": "항해술",
-   "link": "https://www.sailingscuttlebutt.com/2026/11/20/a-humbling-stint-on-the-foredeck/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-11-21T00:38:14.000Z"
-  },
-  {
-   "title": "Sailfaster with Justin Callahan",
-   "t_ko": "팟캐스트 'Sailfaster': Harvard 5회 전국 챔피언 Justin Callahan의 레이싱 사고방식",
-   "s_ko": "Harvard 대학 5회 전국 챔피언 Justin Callahan이 경주 중 차별화된 사고 방식을 공개한다.\n윈드워드 마크 도달 전부터 전술을 계획하고, 다운윈드 구간에서 기회 창출, 위험 회피 판단 타이밍을 강조한다.\n경주자의 사고 프레임이 성적 차이를 만드는 핵심 요소임을 시사한다.",
-   "cat": "항해술",
-   "link": "https://www.sailingscuttlebutt.com/2026/11/20/sailfaster-with-justin-callahan/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-11-20T18:36:58.000Z"
-  },
-  {
-   "title": "Szymon Sikora wins Image Award 2026",
-   "t_ko": "폴란드 사진작가 Szymon Sikora, Pantaenius Yacht Racing Image Award 2026 수상",
-   "s_ko": "폴란드 사진작가 Szymon Sikora가 세일링 국제 사진 경진대회 17회 Pantaenius Yacht Racing Image Award에서 우승했다.\n수상작은 폴란드 Kolobrzeg의 Offshore Power Race 중 태양 일식을 배경으로 한 경주정 실루엣 이미지다.\n152명의 사진작가(30개국)가 참여한 사상 최대 규모 작품 수를 기록했다.",
-   "cat": "기타",
-   "link": "https://www.sailingscuttlebutt.com/2026/11/20/szymon-sikora-wins-image-award-2026/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-11-20T16:36:37.000Z"
-  },
-  {
-   "title": "オーストラリア・メルボルン開催、〈月光〉J/24世界選手権レポート",
-   "t_ko": "J/24 세계선수권, 월광호팀이 호주 멜버른서 도전했지만 항로권 분쟁으로 처음 레이스서 실격",
-   "s_ko": "11월 6~10일 호주 멜버른에서 10개국 38척이 참가한 J/24 세계선수권이 개최됐다.\n일본에서는 월광호, Goo, 앙슈 3팀이 출전했으며, 월광호는 프리월드에서 2일간 4레이스로 우승했다.\n강풍 초일 1~2위로 좋은 출발을 했으나 첫 경기에서 항로권 항의로 뜻밖의 실격을 당했다.",
-   "cat": "레이스",
-   "link": "https://bulkhead.jp/2026/11/119380/",
-   "source": "BULKHEAD JAPAN",
-   "lang": "ja",
-   "date": "2026-11-20T08:30:29.000Z"
-  },
-  {
-   "title": "Safe mooring practices for winter gales",
-   "t_ko": "겨울 폭풍 대비 안전 계류 방법",
-   "s_ko": "영국 항만에서 70mph 이상의 겨울 폭풍 대비를 위한 항만청 체크리스트를 제시한다.\n스프레이후드, 콕핏 커버 등 천 소품의 고정, 돛 덮개의 프래핑(래핑), 헤드세일 정리 등이 권장된다.\n선주는 계절별로 계류 설정을 조정하고 예인력, 계류줄 상태를 미리 점검해야 한다.",
-   "cat": "안전",
-   "link": "https://www.pbo.co.uk/seamanship/safe-mooring-practices-for-winter-gales-107892",
-   "source": "PBO",
-   "lang": "en",
-   "date": "2026-11-20T05:30:13.000Z"
-  },
-  {
-   "title": "Studying technology in offshore racing",
-   "t_ko": "원양 경주 기술 연구: ORC·IRC 공동 태스크포스 출범",
-   "s_ko": "ORC와 IRC가 원양 경주의 자동화 장비와 소수 승무원 항해에 대한 영향을 연구하는 공동 태스크포스를 구성했다.\n기술 위원회, 등급 사무소, 항해장관청, 선주, 단독 항해자 대표와 장비 제조사가 참여한다.\n향후 등급 시스템과 경주 운영 기준이 변경될 가능성이 있다.",
-   "cat": "산업",
-   "link": "https://www.sailingscuttlebutt.com/2026/11/19/studying-technology-in-offshore-racing/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-11-19T21:35:55.000Z"
-  },
-  {
-   "title": "College offshore regatta comes west",
-   "t_ko": "대학 원양 경주, 태평양 북서부로 확대: PNWIOR 첫 개최",
-   "s_ko": "2026년 11월 14~15일 시애틀 Puget Sound에서 첫 Pacific Northwest Intercollegiate Offshore Regatta(PNWIOR)가 9개 대학팀의 J/105 경주로 개최되었다.\n University of Washington Huskies가 4경주 중 3승으로 우승했으며, 새로운 Hamachi Cup을 수상했다.\n동부(일리노이, 뉴욕) IOR 시리즈와 함께 미국 원양 세일링의 미래 세대 양성 기반이 구축되고 있다.",
-   "cat": "산업",
-   "link": "https://www.sailingscuttlebutt.com/2026/11/19/college-offshore-regatta-comes-west/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-11-19T21:30:57.000Z"
-  },
-  {
-   "title": "Cole Brauer: Doing things differently",
-   "t_ko": "Cole Brauer와 Rosalin Kuiper, HERA Ocean Racing 창설",
-   "s_ko": "2023~24 Global Solo Challenge 첫 미국 여성 단독 세계 일주 항해자 Cole Brauer(미국)와 Rosalin Kuiper(네덜란드)가 HERA Ocean Racing을 설립했다.\n두 선수는 2024년 Rolex Yachtswoman of the Year를 수상한 경력을 보유하고 있다.\n여성 주도의 국제 원양 경주 팀 출범은 업계 다양성 확대를 의미한다.",
-   "cat": "산업",
-   "link": "https://www.sailingscuttlebutt.com/2026/11/19/cole-brauer-doing-things-differently/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-11-19T20:23:28.000Z"
+   "date": "2026-11-23T09:40:00.000Z"
   }
  ]
 }

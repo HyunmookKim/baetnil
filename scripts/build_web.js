@@ -201,6 +201,21 @@ function bakeFront(){
     out = out.replace(/(<meta property="og:description" content=")[^"]*(">)/, '$1' + esc(d.desc) + '$2');
     out = out.replace(/(<meta property="og:url" content=")[^"]*(">)/, '$1' + SITE + rel + '$2');
     out = out.replace(/(<link rel="canonical" href=")[^"]*(">)/, '$1' + SITE + rel + '$2');
+    // ★ 5.62 — 링크 미리보기 그림·말·이름도 말마다 (그림은 /og/og-<말>.png, 1200×630)
+    {
+      const OG = { ko:{ loc:'ko_KR', alt:'뱃일 앱 아이콘과 이름 — 요트·보트 항해일지와 정비수첩' },
+                   en:{ loc:'en_US', alt:'Baetnil app icon and name — Boat Maintenance Log' },
+                   ja:{ loc:'ja_JP', alt:'Baetnil のアプリアイコンと名前 — ボート・ヨットの整備と航海日誌' },
+                   ru:{ loc:'ru_RU', alt:'Значок и название приложения Baetnil — судовой журнал и ТО' } }[L];
+      if(OG){
+        const img = SITE + '/og/og-' + L + '.png';
+        out = out.replace(/(<meta property="og:site_name" content=")[^"]*(">)/, '$1' + esc(brand(L)) + '$2')
+                 .replace(/(<meta property="og:locale" content=")[^"]*(">)/, '$1' + OG.loc + '$2')
+                 .replace(/(<meta property="og:image" content=")[^"]*(">)/, '$1' + img + '$2')
+                 .replace(/(<meta property="og:image:alt" content=")[^"]*(">)/, '$1' + esc(OG.alt) + '$2')
+                 .replace(/(<meta name="twitter:image" content=")[^"]*(">)/, '$1' + img + '$2');
+      }
+    }
 
     // ★ 5.57 — 앱 정보(schema.org MobileApplication)를 말마다 굽는다.
     //   사장님(2026-11-15): 「우리 어플도 인공지능 쓰면 나올수있게」·「요트 뭐 말만하면 우리 어플 나올 수 있게」.

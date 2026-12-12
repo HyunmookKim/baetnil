@@ -1,0 +1,16 @@
+워크플로: collect-kr (kr) #124
+결과: success
+커밋: 7bbd558 collect-kr
+시작: 2026-12-12T10:49:59Z · 끝: 2026-12-12T10:54:21Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/48965258639
+
+── 작업: kr → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. Run actions/setup-node@v4 → success
+  4. Run npm install rss-parser@3 → success
+  5. Run node ../scripts/collect_kr.js → success
+  6. commit kr.json → success
+  11. Post Run actions/setup-node@v4 → success
+  12. Post Run actions/checkout@v4 → success
+  13. Complete job → success

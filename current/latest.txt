@@ -1,0 +1,15 @@
+워크플로: collect-current (current) #81
+결과: success
+커밋: c6cdc1a collect-current
+시작: 2026-12-12T10:07:26Z · 끝: 2026-12-12T10:11:47Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/48961392174
+
+── 작업: current → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. Run actions/setup-node@v4 → success
+  4. Run node ../scripts/collect_current.js → success
+  5. commit current.json → success
+  9. Post Run actions/setup-node@v4 → success
+  10. Post Run actions/checkout@v4 → success
+  11. Complete job → success

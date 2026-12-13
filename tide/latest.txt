@@ -1,8 +1,8 @@
-워크플로: collect-tide (tide) #123
+워크플로: collect-tide (tide) #124
 결과: success
-커밋: 043b2c0 collect-tide
-시작: 2026-12-12T09:59:55Z · 끝: 2026-12-12T10:05:29Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/48960691276
+커밋: 681c538 collect-tide
+시작: 2026-12-13T07:51:40Z · 끝: 2026-12-13T07:57:10Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/49083989759
 
 ── 작업: tide → success
   1. Set up job → success

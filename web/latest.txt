@@ -1,8 +1,8 @@
-워크플로: build-web (web) #122
+워크플로: build-web (web) #123
 결과: success
-커밋: 9b573e7 build-web
-시작: 2026-12-13T09:15:01Z · 끝: 2026-12-13T09:15:11Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/49091547620
+커밋: 38e690a build-web
+시작: 2026-12-14T09:38:52Z · 끝: 2026-12-14T09:39:04Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/49256387683
 
 ── 작업: web → success
   1. Set up job → success

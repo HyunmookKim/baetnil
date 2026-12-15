@@ -1,0 +1,16 @@
+워크플로: spot-check (spotcheck) #13
+결과: success
+커밋: 597ff82 spot-check
+시작: 2026-12-15T15:04:20Z · 끝: 2026-12-15T15:41:05Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/49570951961
+
+── 작업: spotcheck → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. Run actions/setup-node@v4 → success
+  4. Run node scripts/spot_check.js → success
+  5. 결과 적기 → success
+  6. 요약 → success
+  11. Post Run actions/setup-node@v4 → success
+  12. Post Run actions/checkout@v4 → success
+  13. Complete job → success

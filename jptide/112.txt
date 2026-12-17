@@ -1,0 +1,15 @@
+워크플로: collect-jp-tide (jptide) #112
+결과: success
+커밋: 7e2b575 collect-jp-tide
+시작: 2026-12-17T22:37:42Z · 끝: 2026-12-17T22:39:08Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50174756390
+
+── 작업: jptide → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. Run actions/setup-node@v4 → success
+  4. Run node ../scripts/collect_jp_tide.js → success
+  5. commit tide-jp.json → success
+  9. Post Run actions/setup-node@v4 → success
+  10. Post Run actions/checkout@v4 → success
+  11. Complete job → success

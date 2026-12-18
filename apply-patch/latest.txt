@@ -1,8 +1,8 @@
-워크플로: 패치 붙이기 (apply-patch) #2
+워크플로: 패치 붙이기 (apply-patch) #3
 결과: success
-커밋: 9539d5b 웹 앱 5.67 패치: 남의 배 번역 빠진 칸 다시 부르기 · 로그인 안 해도 옮겨 둔 것 보기 · 설정 하위 화면 뒤로 가기
-시작: 2026-12-18T10:43:50Z · 끝: 2026-12-18T10:44:21Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/50278723111
+커밋: 3545d54 앱 5.68 켜자마자 마지막 로그인 사람으로 먼저 그리기
+시작: 2026-12-18T11:23:42Z · 끝: 2026-12-18T11:24:12Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50285117854
 
 ── 작업: apply → success
   1. Set up job → success

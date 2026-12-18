@@ -1,0 +1,12 @@
+워크플로: 패치 붙이기 (apply-patch) #3
+결과: success
+커밋: 3545d54 앱 5.68 켜자마자 마지막 로그인 사람으로 먼저 그리기
+시작: 2026-12-18T11:23:42Z · 끝: 2026-12-18T11:24:12Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50285117854
+
+── 작업: apply → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. 아직 안 붙인 패치를 붙인다 → success
+  6. Post Run actions/checkout@v4 → success
+  7. Complete job → success

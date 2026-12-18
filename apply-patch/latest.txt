@@ -1,8 +1,8 @@
-워크플로: 패치 붙이기 (apply-patch) #6
+워크플로: 패치 붙이기 (apply-patch) #7
 결과: success
-커밋: 7054506 앱 5.70 — 컴퓨터 큰 화면에서 가운데 한 줄(720px) · 앱 안 브라우저에 X 추가
-시작: 2026-12-18T16:19:28Z · 끝: 2026-12-18T16:19:47Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/50336574881
+커밋: 3003b71 앱 5.71 — 검정 화면 글씨·아이콘 무채색
+시작: 2026-12-18T16:58:25Z · 끝: 2026-12-18T16:58:40Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50344002996
 
 ── 작업: apply → success
   1. Set up job → success

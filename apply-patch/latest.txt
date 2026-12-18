@@ -1,8 +1,8 @@
-워크플로: 패치 붙이기 (apply-patch) #5
+워크플로: 패치 붙이기 (apply-patch) #6
 결과: success
-커밋: d0d5fb9 앱 5.69 패치 첫째 조각 — 둘째(569b)와 한 번에 붙는다 (사장님 허락 「해라」 2026-12-18)
-시작: 2026-12-18T15:51:30Z · 끝: 2026-12-18T15:51:48Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/50331251051
+커밋: 7054506 앱 5.70 — 컴퓨터 큰 화면에서 가운데 한 줄(720px) · 앱 안 브라우저에 X 추가
+시작: 2026-12-18T16:19:28Z · 끝: 2026-12-18T16:19:47Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50336574881
 
 ── 작업: apply → success
   1. Set up job → success

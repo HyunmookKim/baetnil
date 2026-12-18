@@ -1,0 +1,12 @@
+워크플로: 패치 붙이기 (apply-patch) #5
+결과: success
+커밋: d0d5fb9 앱 5.69 패치 첫째 조각 — 둘째(569b)와 한 번에 붙는다 (사장님 허락 「해라」 2026-12-18)
+시작: 2026-12-18T15:51:30Z · 끝: 2026-12-18T15:51:48Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50331251051
+
+── 작업: apply → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. 아직 안 붙인 패치를 붙인다 → success
+  6. Post Run actions/checkout@v4 → success
+  7. Complete job → success

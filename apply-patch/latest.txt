@@ -1,8 +1,8 @@
-워크플로: 패치 붙이기 (apply-patch) #7
+워크플로: 패치 붙이기 (apply-patch) #8
 결과: success
-커밋: 3003b71 앱 5.71 — 검정 화면 글씨·아이콘 무채색
-시작: 2026-12-18T16:58:25Z · 끝: 2026-12-18T16:58:40Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/50344002996
+커밋: 5b21fb7 앱 5.72 — 처음 온 사람의 길 (내 배 첫 칸 정비 · 로그인 안 했으면 위쪽 띠 「로그인」 · 시작하기 맨 위 로그인…
+시작: 2026-12-19T06:19:12Z · 끝: 2026-12-19T06:19:32Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50453617819
 
 ── 작업: apply → success
   1. Set up job → success

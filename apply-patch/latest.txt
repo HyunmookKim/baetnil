@@ -1,8 +1,8 @@
-워크플로: 패치 붙이기 (apply-patch) #8
+워크플로: 패치 붙이기 (apply-patch) #9
 결과: success
-커밋: 5b21fb7 앱 5.72 — 처음 온 사람의 길 (내 배 첫 칸 정비 · 로그인 안 했으면 위쪽 띠 「로그인」 · 시작하기 맨 위 로그인…
-시작: 2026-12-19T06:19:12Z · 끝: 2026-12-19T06:19:32Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/50453617819
+커밋: 960ea1b 앱 5.73 — 애플 심사용 계정 것(배 둘러보기의 「심사용 배」 등)이 다른 사람에게 안 보이게 · index.html 과…
+시작: 2026-12-19T11:59:44Z · 끝: 2026-12-19T12:00:03Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50484632161
 
 ── 작업: apply → success
   1. Set up job → success

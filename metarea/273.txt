@@ -1,0 +1,15 @@
+워크플로: collect-metarea (metarea) #273
+결과: success
+커밋: 7db3858 collect-metarea
+시작: 2026-12-19T00:41:35Z · 끝: 2026-12-19T00:41:55Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50419914822
+
+── 작업: collect → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. Run actions/setup-node@v4 → success
+  4. Run node scripts/collect_metarea.js app/warn-metarea11.json → success
+  5. commit warn-metarea11.json → success
+  9. Post Run actions/setup-node@v4 → success
+  10. Post Run actions/checkout@v4 → success
+  11. Complete job → success

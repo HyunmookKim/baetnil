@@ -1,8 +1,8 @@
-워크플로: collect-news (news) #38
+워크플로: collect-news (news) #39
 결과: success
-커밋: cb953fb collect-news
-시작: 2026-12-17T01:38:04Z · 끝: 2026-12-17T01:45:04Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/49952306232
+커밋: b129e7a collect-news
+시작: 2026-12-20T23:58:15Z · 끝: 2026-12-21T00:05:13Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50697757358
 
 ── 작업: news → success
   1. Set up job → success

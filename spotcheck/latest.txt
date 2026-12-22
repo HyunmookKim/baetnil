@@ -1,8 +1,8 @@
-워크플로: spot-check (spotcheck) #13
+워크플로: spot-check (spotcheck) #14
 결과: success
-커밋: 597ff82 spot-check
-시작: 2026-12-15T15:04:20Z · 끝: 2026-12-15T15:41:05Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/49570951961
+커밋: 27cdd03 spot-check
+시작: 2026-12-22T02:21:09Z · 끝: 2026-12-22T02:59:31Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/50953103254
 
 ── 작업: spotcheck → success
   1. Set up job → success

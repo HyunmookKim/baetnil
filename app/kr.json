@@ -1,13 +1,109 @@
 {
- "updated": "2026-12-22T02:28:07.859Z",
+ "updated": "2026-12-23T00:52:05.475Z",
  "gov": [
+  {
+   "title": "지엠티, 해경 항공기에 AI 실어…불법어선·조난자 하늘서 찾는다",
+   "press": "한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNX0o3TEl6UFg3UWhkOUhHY1d6UDJibWxZMGlxWm16WHVjeEJEN0l4YTZrc2ZYMDQtcVNCV0xrX0ROX1MwWm9BSDJ4U3NoVnVzTElzeDFrTEpYZw?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-23T00:20:02.000Z",
+   "cat": "기타"
+  },
+  {
+   "title": "\"해상경정장 도입해 해양레저관광 활성화해야\"…23일 국회서 정책토론회",
+   "press": "해사신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vS1NpcGdZbDUzNndMUTg3LXpCajNBcTNnOVhuYVVtTnpxYXY4ZU9oelhkbV8ySFBoU2JUWkwzakNNNi1VNURfZVlDSWVEcEJMemFBZmhnU0UxX1J1SC1GbFI2OXdjdHBSTWVJ?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-23T00:05:00.000Z",
+   "cat": "산업"
+  },
+  {
+   "title": "제주 김녕항 인근 해상서 낚시어선 침수…승선원 16명 전원 무사",
+   "press": "제주뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aSzdEOERQM1JhZ3RydHRDQWVpSEtSOXRQa2pNMWJhVUVFZWp4YnhCTkFwOG5sNjBNTUJxaHU3TE1FTTFkdHZHbnN4RXhQVTI5NlZuc0JXQVp2RGhtX1ZyRGZ0WUVldXVOT3pr0gFuQVVfeXFMTUlGZlVtSmlLNGtPZ2JseV96QWRjSXhVU0JKTzJVcy1KQUlhMVBqRGcwOEFMNTdxOGJxZGpYODIyc0RZYWdSV2ZGYThib0hEQ3h6MjVfcUQyWmczWEswc2pWYWFkMmF6X0Utc0ZCUlE?oc=5",
+   "source": "해양안전",
+   "date": "2026-12-22T13:30:55.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "인천 해양안전 19개 기관, 겨울철 사고 예방 협력 강화…위험요인 10건 점검",
+   "press": "해사신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhTk1yZXZsSVlHTExpbjdUclJ6ajVhYVlBQjc5MzJWMTZ6cHBEbGJ1SzFGMFY1LUpsQk80STJTQkdKVEx4eE9EWDN1THRYLWZFcnRjZGVvS0g3WkY5TlRzY2hiZmxIaW9MdEg0?oc=5",
+   "source": "해양안전",
+   "date": "2026-12-22T10:59:00.000Z",
+   "cat": "기타"
+  },
   {
    "title": "울진해경, AI 기반 해상위기상황 조난신고장치 해상 실증 실시",
    "press": "울진투데이",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FM0piMHlobUR0d0RNOTJOYnYxVWtxcVhrNXN1UHk3S3ZCMHp0SnRWNXVGb0JLVXRVeS1UaDJVUFpYVUYtTm56eERpWEJZaTA1TzJoX0xOQ1dSbUdQNWExb0RFbjkxSUJteElJ?oc=5",
    "source": "해양안전",
-   "date": "2026-12-22T02:22:41.000Z",
+   "date": "2026-12-22T09:14:38.000Z",
+   "cat": "기타"
+  },
+  {
+   "title": "낚시어선 80대 승객 응급 이송…평택해양경찰서, 인천 길병원까지 헬기 후송",
+   "press": "타파인",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WlUyVkdCZzBCeUNNbE5lUkp5cWhFSXp2ZG81NGlDaURGZlR2NlduNkVRVFBYMWhMblc2Y1pUS05hQWRLNWNETmctZTRCREFfeU9wNUM0LTJRNmVaLXc?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-22T09:08:15.000Z",
    "cat": "안전"
+  },
+  {
+   "title": "제주항 북서쪽 해상 어선 화재…승선원 4명 구조 후 선체 침몰",
+   "press": "BBS 불교방송",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDSUY5UlI3WnNERXFIUUsyYl9KdXhsSldvaXVjMWxXYXl4MWpIV1BYZmdnSk1XN2M5ZmJQMWdYU3lXRjFWejFtUVdXMUh5cWVxMHhQWm1zbXc5VmI3RGE0dmFucE5yc0VQUU9r?oc=5",
+   "source": "해양안전",
+   "date": "2026-12-22T08:40:37.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "외국인 선원 해양사고 예방교육, 모국어로 제공한다…인도네시아·미얀마·베트남어 지원",
+   "press": "뉴스코리아",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fNy1QWDl4VnNucmYxWnV2RllXandDNldVSUl4SnUwZk5iYVJGbWZSekEtNF9Pb2xfMkI5emFFSm4za0RKX3ZZaEdmQXJjdEg4STBUZGI4Qm9IeU1uLTVFMmRSR3dDblFsWEFkUnln?oc=5",
+   "source": "해양안전",
+   "date": "2026-12-22T08:16:01.000Z",
+   "cat": "규정"
+  },
+  {
+   "title": "통영 매물도 인근 해상서 조업 중 손가락 절단 사고…해경 구조",
+   "press": "쿠키뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxQzVmdXN6S2ZXemJLVG5iMlFrWUEteG81T3hWS0dVeFJSd29FVjVqbWJ2TUpvRURDWV9abjZVTlBSLV9MZDVaTHZObGozbTdPc2p2QkhXTUw5YXlyNXR4d25Pdw?oc=5",
+   "source": "해양안전",
+   "date": "2026-12-22T07:38:28.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "어선 화재 잇따라‥\"겨울철 전기 사용 주의\"",
+   "press": "제주MBC",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZdlE5RVVYcmxhMW9qVy00akloZVY5SVVVLXlWLW5jeU1jU2xRNzZEQUxiaklZOG1BQ21hSnBtblZfVEpzdXlkVVNFT0w5Mlk?oc=5",
+   "source": "낚시·어선",
+   "date": "2026-12-22T07:17:50.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "제주 가파도 해상서 20톤급 어선 화재…남해어업관리단 신속 진압·승선원 8명 전원 구조",
+   "press": "제주뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdlNNOWdVNnNPdWpYVEdFTzdLTU1ER3RjMFlMQTY5LUJKeERmUGk3OWZKNm9GQ3RmNzNObnZRM1NMOFg0R1B6NE04enI0XzB0NHVsUlNfNk9XTUZZMVlGZ1BRQ1RMTUlYV2t30gFuQVVfeXFMUFJjUzBHYXhxNVJYbU1ULWlnRUtNYnZLa05BVFBoRU1uQU5VRDlza0FlLW1SUjZ5LUhtQUltUmtscFNxdFV5TGQ3VWZvQUkzNDB3TnBSVllCOGxnZjMzcGdEdDB3SmNFVXB0dnRXOHc?oc=5",
+   "source": "낚시·어선",
+   "date": "2026-12-22T05:52:32.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "항만 안전관리 모범 사례 한자리에…‘제4회 대한민국 항만안전대상’ 개최",
+   "press": "물류신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iYnRfSlZXMnlXZUF3Um8zZWlFeHhFNTJHTGhFMHZrZ1I4ZkdwVkx6SDAtelhST0NZM3hjclpPTlJrM3pJSDl3eTJWaXp5ZnlrYVJSUWRXaDIxWEgya01ISXl5TUEyU3lqLUUw?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-22T04:31:54.000Z",
+   "cat": "기타"
+  },
+  {
+   "title": "중부해경청, 안전인증 안받은 中패들보드 유통업자 적발",
+   "press": "뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2NjNzRXF3ZzBVMFVvZExjQklyLTZLbXVscnNCWVdhRWxpa18xYlRNRWVoS2lIMzBwTlhBeEZuYkpZWWJkY2xuSkZ5ckluSmJIQU9Gc1hIOXJaY2xUa3NCSFk2eG05U3JkY2dFS2NwRlhVNHBnMGhUbNIBeEFVX3lxTFB2NjNzRXF3ZzBVMFVvZExjQklyLTZLbXVscnNCWVdhRWxpa18xYlRNRWVoS2lIMzBwTlhBeEZuYkpZWWJkY2xuSkZ5ckluSmJIQU9Gc1hIOXJaY2xUa3NCSFk2eG05U3JkY2dFS2NwRlhVNHBnMGhUbA?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-22T02:30:40.000Z",
+   "cat": "규정"
   },
   {
    "title": "[2보] 제주항 북동쪽 해상서 60대 선장 실종…수색 이어져",
@@ -31,14 +127,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tcjg3ZzNYVkt3dm9ybmswQXl2UmFnVDE0RE16NFZEUnRQdkhSZmpraVpOeXJGVURmMGhjWE1nVzFpSVRDX28tX2VBalVZNkFZ?oc=5",
    "source": "낚시·어선",
    "date": "2026-12-22T01:57:04.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "[영상]가파도 해상서 20톤 어선 화재…승선원 8명 전원 구조",
-   "press": "뉴스N제주",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuTzZtbXBNMy1Kc0JIVWpRN3loNlpheHBFYm4tbU1KeWRJTGFuNW9NOGJHX2RCWjhBdTluTXh2bWxoYzhzdGJLb3ZxN1ZnZEN6VDBPQWx0M0J5VVJXT3lrYTcySmQxbGNPbld4UA?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-22T01:45:20.000Z",
    "cat": "안전"
   },
   {
@@ -592,103 +680,13 @@
    "source": "낚시·어선",
    "date": "2026-12-16T01:46:16.000Z",
    "cat": "안전"
-  },
-  {
-   "title": "해양오염사고 대응력 높인다… 방제역량 강화 워크숍 개최",
-   "press": "뉴스데일리",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VTXlNamNJMzF2NGRZZGVoNDNvTGRDT2xCUnl1RWpzUGpMTXJGeHRTT2JXVlhfcngwSmtZOC13UklkVDFvT19EenlxdVlENDR3Q2I0MDhYMzdvbzJHdlA3RFhPNTZpRzk2NGY4?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-15T13:00:35.000Z",
-   "cat": "기타"
-  },
-  {
-   "title": "창원해양경찰서, 겨울철 유·도선 해양사고 예방 합동훈련",
-   "press": "뉴스타운",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9haTZFV1V0YzRESnd1SkhoZ2UzRXB5SXVnUll4ZkNYN1kwclN4aWlVTU9OQWhzeW5EXzZ4cWx5VzViM0NJamtzaTlxc2JucHp3bnhlZFlqeDBQcG1JTE1taW9DaFgzT0RyRGJmT293?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-15T11:26:18.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "수협, 수산업-해상풍력 상생 방안 대정부 건의",
-   "press": "수산인신문",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOQy1yWU1jRkhZZkFibkxkN0h1NzRIcGtzdm5INnE5UThYdDBmVU9wSGRmODVMMEU2NkRzTDlVWGJkbUJqWkNPX1NJSDhlTGp4V3JpTC1qZEJCTklXYzhhbEdHNkd1Y2JjNmc?oc=5",
-   "source": "해양정책",
-   "date": "2026-12-15T09:40:04.000Z",
-   "cat": "산업"
-  },
-  {
-   "title": "동해해경청, 혹한기 해양사고 대응태세·구조대원 안전 점검",
-   "press": "뉴스타운",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBabWM1ODFYcXNmOUVyeFA5Vy16bDRCMzNYc3ZyTVpTWlpPV1BBUXlrV1BvVE56SUVMZEVhanR4bkVFTXhnSTluUFAyNlp1anRaZVFSVXhGNmFGYUVVa3NmYi1pR3dLWnRzeng2U2t3?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-15T09:19:13.000Z",
-   "cat": "기타"
-  },
-  {
-   "title": "거제 함목해수욕장 인근 해상서 60대 남성 익수…해경 구조 후 병원 이송",
-   "press": "거제신문",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jTVloRHdLSzlXa0w5OVBPczBPYWZzSFJ5cU8wMU81SVlBUFlZdzItaXppWUFxN2R3SzlEMmMtRGlGQ0dkdHREanlYSkRSY0hJcDJfbVduTng2NHAtSS1HbVI3aEhkbjVRT3VXZ25R?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-15T08:32:13.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "군산해경, 겨울철 선박 운항 위협하는 해상 부유물 주의 당부",
-   "press": "한국방송뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5UVZieFJuMHdhT1hJVmFKa2tJc2lfQlluTkJlaHFEOVUzR3ZjTnhPcjBBRElDS0tFU3VRTHlQeFhpTEVCRHAtTXUxWFpMOTJObk1Odk5nT1BiSGsxTEJJOQ?oc=5",
-   "source": "낚시·어선",
-   "date": "2026-12-15T08:05:00.000Z",
-   "cat": "기상"
-  },
-  {
-   "title": "긴급 피항 중인 중국어선, 조업일지 부실기재 적발…목포해경 나포 후 석방",
-   "press": "뉴스21 통신",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WMHZGY1AyTmJEYlEzVDZrUUlRME0xRTNmeHEzc3RWb094NVEwR0F4MVZTSUU3dmxMcnpXQ3djMXR1VzhNbm9GVXVNZ0Ita0VfUlFUN0l3?oc=5",
-   "source": "해양정책",
-   "date": "2026-12-15T07:49:20.000Z",
-   "cat": "규정"
-  },
-  {
-   "title": "창원해경, 동절기 유·도선 민·관 합동 비상대응훈련 실시",
-   "press": "시사우리신문",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mS2I5amhuNEwwN0dtb1J5UTkySlpVMTdqcGlITFZfUjlHUWJQODh3S3R4RDR2YXk4LWlncmsxcGhwdVhVaXliZUxFMXBRUFlPSlE?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-15T06:28:00.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "부산 영도구 해상 기름 유출 사고···부산해경 긴급 출동해 오염물질 전량 제거",
-   "press": "더경남뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JNWYwbWl3a2hhSnpZNUlSaDYzTmliSDBadUhGNExpSXVHUVo1WWpvY3ZMTHRyZHFTZUxHQW5vRkpldkJiRHVFanN2eUptR05ZN3E5dA?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-15T05:51:28.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "홋줄 걸린 보트 돕다가 스크루 감긴 보트…해경, 기상악화 속 구조",
-   "press": "뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByeXdVVjBtdGFlR21CNFZfeVM0VHlaZUstbXM3U3R0ejJoQ01kanl1Szl5eFduMG9VTkhfenhDWjB0QlVlU3VQb203M2NTQmFvSURiWFRiMDZOUkJnVkhF?oc=5",
-   "source": "요트·마리나",
-   "date": "2026-12-15T04:16:57.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "부산 수영구 남천항 해상서 모터보트 표류·선장 추락…해경·소방 긴급 구조",
-   "press": "세계비즈",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sMmI5VFhQaXlBU3Z1YnZOR1VydHZpWkhRa2w2ZnNlekxhRHR5c3V0SThZZEZvNnpBUkNKQnFJbEdFMVU2RUgyeUNjcHE3UGdCZVUzRThWc1ppTUh4?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-15T03:10:09.000Z",
-   "cat": "안전"
   }
  ],
  "wx": {
   "src": "NEWS",
   "active": [
-   "남해 동부 중간먼바다에 풍랑주의보 해제",
-   "[오늘의 날씨] 동해중부 먼바다 풍랑주의보 07시 해제…21일 너울성 파도 여전히 주의",
-   "제주 남쪽 먼바다 등 3곳 풍랑주의보 해제",
-   "남해 동부 안쪽 먼바다에 풍랑주의보 해제"
+   "제주 남쪽 먼바다에 22일 0시 풍랑주의보 해제",
+   "[오늘의 날씨] 동해중부 먼바다 풍랑주의보 07시 해제…21일 너울성 파도 여전히 주의"
   ],
   "summary": "※ 언론 보도 기준 — 기상청 실시간 확인 필수"
  }

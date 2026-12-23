@@ -1,8 +1,8 @@
-워크플로: collect-kr (kr) #134
+워크플로: collect-kr (kr) #135
 결과: success
-커밋: 27cdd03 collect-kr
-시작: 2026-12-22T02:27:42Z · 끝: 2026-12-22T02:28:11Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/50954138242
+커밋: cbb382b collect-kr
+시작: 2026-12-23T00:51:43Z · 끝: 2026-12-23T00:52:10Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/51212519126
 
 ── 작업: kr → success
   1. Set up job → success

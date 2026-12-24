@@ -1,8 +1,8 @@
-워크플로: collect-current (current) #93
+워크플로: collect-current (current) #94
 결과: success
-커밋: 33d17a1 collect-current
-시작: 2026-12-23T23:43:22Z · 끝: 2026-12-23T23:48:41Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/51466108610
+커밋: 4abfd51 collect-current
+시작: 2026-12-24T23:27:21Z · 끝: 2026-12-24T23:31:37Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/51686251584
 
 ── 작업: current → success
   1. Set up job → success

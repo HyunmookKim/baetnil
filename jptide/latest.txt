@@ -1,8 +1,8 @@
-워크플로: collect-jp-tide (jptide) #120
+워크플로: collect-jp-tide (jptide) #121
 결과: success
-커밋: d570584 collect-jp-tide
-시작: 2026-12-25T23:15:33Z · 끝: 2026-12-25T23:17:36Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/51862845461
+커밋: eded4e8 collect-jp-tide
+시작: 2026-12-26T22:33:51Z · 끝: 2026-12-26T22:35:42Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/52018811433
 
 ── 작업: jptide → success
   1. Set up job → success

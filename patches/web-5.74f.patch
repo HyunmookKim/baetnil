@@ -1,0 +1,59 @@
+diff --git a/app/index.html b/app/index.html
+index 85f0d6e..f0c1f38 100644
+--- a/app/index.html
++++ b/app/index.html
+@@ -53569,51 +53569,53 @@ window.__boot = 'start';
+         keys.forEach(k => {
+           const v = boat[k];
+           body[k] = (v === undefined || v === null)
+             ? (k in BOAT_DEFAULTS ? BOAT_DEFAULTS[k] : null) : v;
+         });
+         if(boat.memAt && Object.keys(boat.memAt).length) body.memAt = boat.memAt;
+         const 지울것 = memGone(boat, cb);
+         Object.keys(지울것).forEach(k => {
+           if(!지울것[k].length) return;
+           body[k] = Object.assign({}, body[k] || {});
+           지울것[k].forEach(id => { body[k][id] = deleteField(); });
+         });
+         return body;
+       };
+       try{
+         // ★ 5.74 — 지금 클라우드의 명단을 보고 맞춘 뒤 올린다. 읽고 쓰는 사이에 다른 저장이 끼면 처음부터 다시 한다(runTransaction).
+         //   따로 읽고 따로 쓰면, 느린 인터넷에서 먼저 출발한 저장이 내보낸 뒤에 도착해 그 사람을 되살린다(아이폰 검사 #67 에서 드러남).
+         try{
+           await netWait(runTransaction(fdb, async tx => {
+             const s = await tx.get(ref), cb = s.exists() ? s.data() : null;
+             if(cb) memMerge(boat, cb);
+             tx.set(ref, fsSafe(짓기(cb)), { merge:true });
+           }), NET_SEC);
+         }catch(e){
+           // 아직 없는 배(처음 올리는 배)는 규칙이 읽기를 거절한다 — 그대로 새로 올린다. 그 밖(인터넷)은 못 올린 것이다.
+-          if(!e || e.code !== 'permission-denied') throw e;
++          //   ★ 새 배는 만든 사람이 선주다. 선주가 아닌데 거절당했으면 볼 권한이 없는 것이라 쓰지 않는다 —
++          //     쓰면 서버는 거절하는데, 그 답이 올 때까지 이 기기에는 내가 회원인 것처럼 보인다(안드로이드 15 검사 #179 에서 드러남).
++          if(!e || e.code !== 'permission-denied' || !boatOwnedBy(boat, fauth.currentUser && fauth.currentUser.uid)) throw e;
+           await setDoc(ref, 짓기(null), { merge:true });
+         }
+         try{ await window.__boatIndex.put(boat); }catch(_){}   // 운영자 목록 한 줄 — 안 돼도 배 저장은 된 것이다
+         return true;
+       }catch(e){ console.warn('배 저장 실패', e.code || e.message); return false; }
+     };
+     // ── 운영자가 보는 배 목록 (5.18) — 이름·선종·선주·인원·만든 날만. 기록은 없다.
+     window.__boatIndex = {
+       async put(boat){
+         if(!fauth.currentUser || !boat || !boat.id || typeof boatIndexBody !== 'function') return false;
+         const body = boatIndexBody(boat); if(!body) return false;
+         await setDoc(doc(fdb, 'boatIndex', String(boat.id)), body);
+         return true;
+       },
+       async del(id){
+         try{ await deleteDoc(doc(fdb, 'boatIndex', String(id))); }catch(_){}
+       },
+       // 운영자만 읽힌다 (규칙)
+       async list(){
+         const snap = await getDocs(collection(fdb, 'boatIndex'));
+         return e2eHideAdmin(snap.docs.map(d => Object.assign({}, d.data(), { id: d.id })), ['owner']);
+       }
+     };
+ 
+     // 내가 구성원으로 들어 있는 배를 클라우드에서 받아온다.

@@ -1,0 +1,12 @@
+워크플로: 패치 붙이기 (apply-patch) #10
+결과: success
+커밋: 13fd06b 홈페이지 내려받기 칸 3+1 → 2+2 · 뉴스 제목 끝 「> 뉴스」 와 주소로 온 언론사 이름 정리 (패치)
+시작: 2026-12-27T00:50:03Z · 끝: 2026-12-27T00:50:17Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/52033946124
+
+── 작업: apply → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. 아직 안 붙인 패치를 붙인다 → success
+  6. Post Run actions/checkout@v4 → success
+  7. Complete job → success

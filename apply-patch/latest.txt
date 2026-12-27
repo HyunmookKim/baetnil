@@ -1,8 +1,8 @@
-워크플로: 패치 붙이기 (apply-patch) #9
+워크플로: 패치 붙이기 (apply-patch) #10
 결과: success
-커밋: 960ea1b 앱 5.73 — 애플 심사용 계정 것(배 둘러보기의 「심사용 배」 등)이 다른 사람에게 안 보이게 · index.html 과…
-시작: 2026-12-19T11:59:44Z · 끝: 2026-12-19T12:00:03Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/50484632161
+커밋: 13fd06b 홈페이지 내려받기 칸 3+1 → 2+2 · 뉴스 제목 끝 「> 뉴스」 와 주소로 온 언론사 이름 정리 (패치)
+시작: 2026-12-27T00:50:03Z · 끝: 2026-12-27T00:50:17Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/52033946124
 
 ── 작업: apply → success
   1. Set up job → success

@@ -1,0 +1,66 @@
+diff --git a/en/index.html b/en/index.html
+index b839736..e734106 100644
+--- a/en/index.html
++++ b/en/index.html
+@@ -83,3 +83,4 @@ h1{font-size:40px; font-weight:800; letter-spacing:-0.02em; margin-bottom:14px}
+ .get{padding:0 0 52px}
+-.getgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px}
++.getgrid{display:grid; grid-template-columns:1fr; gap:12px}
++@media (min-width:500px){ .getgrid{grid-template-columns:repeat(2,1fr)} }
+ .btn{
+diff --git a/index.html b/index.html
+index 48f08d5..f842596 100644
+--- a/index.html
++++ b/index.html
+@@ -83,3 +83,4 @@ h1{font-size:40px; font-weight:800; letter-spacing:-0.02em; margin-bottom:14px}
+ .get{padding:0 0 52px}
+-.getgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px}
++.getgrid{display:grid; grid-template-columns:1fr; gap:12px}
++@media (min-width:500px){ .getgrid{grid-template-columns:repeat(2,1fr)} }
+ .btn{
+diff --git a/ja/index.html b/ja/index.html
+index 3a4da24..17e99b3 100644
+--- a/ja/index.html
++++ b/ja/index.html
+@@ -83,3 +83,4 @@ h1{font-size:40px; font-weight:800; letter-spacing:-0.02em; margin-bottom:14px}
+ .get{padding:0 0 52px}
+-.getgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px}
++.getgrid{display:grid; grid-template-columns:1fr; gap:12px}
++@media (min-width:500px){ .getgrid{grid-template-columns:repeat(2,1fr)} }
+ .btn{
+diff --git a/ru/index.html b/ru/index.html
+index 75198da..bcdc681 100644
+--- a/ru/index.html
++++ b/ru/index.html
+@@ -83,3 +83,4 @@ h1{font-size:40px; font-weight:800; letter-spacing:-0.02em; margin-bottom:14px}
+ .get{padding:0 0 52px}
+-.getgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px}
++.getgrid{display:grid; grid-template-columns:1fr; gap:12px}
++@media (min-width:500px){ .getgrid{grid-template-columns:repeat(2,1fr)} }
+ .btn{
+diff --git a/scripts/collect_kr.js b/scripts/collect_kr.js
+index 5bba497..dbf3752 100644
+--- a/scripts/collect_kr.js
++++ b/scripts/collect_kr.js
+@@ -31,2 +31,6 @@ const GOV_MAX = 14;
+ 
++// ★ 2026-12-27 — 언론사 홈페이지의 갈래 이름이 제목 끝에 「> 뉴스」 로 붙어 오거나, 언론사 이름 대신 홈페이지 주소가 오는 곳이 있다.
++function cleanTitle(t){ return String(t||'').replace(/(\s*>\s*[^>…"”]{1,12})+$/, '').trim() || String(t||''); }
++function cleanPress(p){ return String(p||'').trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '').replace(/\/+$/, ''); }
++
+ async function collectGov(){
+@@ -41,3 +45,3 @@ async function collectGov(){
+         const mm = raw.match(/^(.*) - ([^-]+)$/);
+-        return { title: mm? mm[1] : raw, press: mm? mm[2] : '', link: it.link||'', source: g.name,
++        return { title: cleanTitle(mm? mm[1] : raw), press: cleanPress(mm? mm[2] : ''), link: it.link||'', source: g.name,
+           date: d? new Date(d).toISOString():'' };
+diff --git a/site.html b/site.html
+index 3479fbf..0caa053 100644
+--- a/site.html
++++ b/site.html
+@@ -83,3 +83,4 @@ h1{font-size:40px; font-weight:800; letter-spacing:-0.02em; margin-bottom:14px}
+ .get{padding:0 0 52px}
+-.getgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px}
++.getgrid{display:grid; grid-template-columns:1fr; gap:12px}
++@media (min-width:500px){ .getgrid{grid-template-columns:repeat(2,1fr)} }
+ .btn{

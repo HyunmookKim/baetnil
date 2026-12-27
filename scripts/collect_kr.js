@@ -29,6 +29,10 @@ const GOV_FEEDS = [
 ];
 const GOV_MAX = 14;
 
+// ★ 2026-12-27 — 언론사 홈페이지의 갈래 이름이 제목 끝에 「> 뉴스」 로 붙어 오거나, 언론사 이름 대신 홈페이지 주소가 오는 곳이 있다.
+function cleanTitle(t){ return String(t||'').replace(/(\s*>\s*[^>…"”]{1,12})+$/, '').trim() || String(t||''); }
+function cleanPress(p){ return String(p||'').trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '').replace(/\/+$/, ''); }
+
 async function collectGov(){
   const parser = new Parser({ timeout: 20000, headers: UA });
   const out = [];
@@ -39,7 +43,7 @@ async function collectGov(){
         const d = it.isoDate || it.pubDate;
         const raw = strip(it.title);
         const mm = raw.match(/^(.*) - ([^-]+)$/);
-        return { title: mm? mm[1] : raw, press: mm? mm[2] : '', link: it.link||'', source: g.name,
+        return { title: cleanTitle(mm? mm[1] : raw), press: cleanPress(mm? mm[2] : ''), link: it.link||'', source: g.name,
           date: d? new Date(d).toISOString():'' };
       }).filter(x=>x.title && x.date)
         .sort((a,b)=> new Date(b.date)-new Date(a.date))

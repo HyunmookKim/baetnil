@@ -81,7 +81,8 @@ h1{font-size:40px; font-weight:800; letter-spacing:-0.02em; margin-bottom:14px}
 .tag b{color:var(--tx); font-weight:600}
 
 .get{padding:0 0 52px}
-.getgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px}
+.getgrid{display:grid; grid-template-columns:1fr; gap:12px}
+@media (min-width:500px){ .getgrid{grid-template-columns:repeat(2,1fr)} }
 .btn{
   display:block; background:var(--sf); border:1px solid var(--ln); border-radius:14px;
   padding:18px 20px; text-align:left; color:var(--tx); text-decoration:none;

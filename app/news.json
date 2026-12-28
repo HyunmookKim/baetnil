@@ -1,7 +1,157 @@
 {
- "updated": "2026-12-24T00:58:22.472Z",
- "candidates": 85,
+ "updated": "2026-12-28T00:21:16.817Z",
+ "candidates": 59,
  "items": [
+  {
+   "title": "M2H - Light winds and tight competition",
+   "t_ko": "멜버른-호바트 경기: 약풍과 안개 속 함대 양분, 카디바라 선두 확대",
+   "s_ko": "밤과 이른 아침의 약풍과 안개로 멜버른-호바트 요트 경기 함대가 두 그룹으로 분리되었다.\n선두 카디바라가 나머지 함대에 대해 큰 격차를 벌렸다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302506/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T23:47:00.000Z"
+  },
+  {
+   "title": "Sydney Hobart - Who Will Win Line Honours?",
+   "t_ko": "시드니-호바트 경기: 라인 아너스 우승 경쟁 - 트리베카 로열과 인포트랙의 '주차장'",
+   "s_ko": "라인 아너스 우승 종료 시간이 12월 28일(월) 오후로 예상되나 경쟁은 여전히 진행 중이다.\n트리베카 로열과 인포트랙이 마리아 아일랜드 근처에서 약풍의 '주차장'(풍속 급감 현상)에 진입할 가능성이 높다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302505/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T23:42:00.000Z"
+  },
+  {
+   "title": "Tribeca Loyal still out front in race to Hobart",
+   "t_ko": "시드니-호바트 경기: 트리베카 로열 선두 유지, 호바트 피니시라인까지 약풍 대기",
+   "s_ko": "오전 7시 기준 경기 선두 트리베카 로열과 추격 선박 인포트랙 간 거리는 13해리다.\n4척의 100피트 메시 요트와 호바트 피니시라인(카스트레이 에스플라네이드) 사이에 최소 하나 이상의 약풍 지역('주차장')이 더 있을 것으로 예상된다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302504/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T22:35:00.000Z"
+  },
+  {
+   "title": "2026 RSHYR - Should you be wondering…",
+   "t_ko": "2026 롤렉스 시드니-호바트 경기 규정: 속도 범프로 함대 대폭 분산",
+   "s_ko": "2026 경기 규정 변화로 인해 함대가 이전보다 훨씬 더 분산되는 현상이 발생했다.\n속도 범프(speed bumps)라는 새로운 규정 요소가 함대 간격 증가의 직접적인 원인이다.",
+   "cat": "산업",
+   "link": "https://www.sail-world.com/news/302503/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T20:40:00.000Z"
+  },
+  {
+   "title": "The Latest X-Yachts Models at boot Düsseldorf 2027",
+   "t_ko": "X-Yachts, 부트 뒤셀도르프 2027에서 신형 XR 41 스포츠와 X46 MkII 공개",
+   "s_ko": "X-Yachts가 2027년 부트 뒤셀도르프 전시회에서 XR 41 스포츠와 X46 MkII를 선보인다.\nX46 MkII는 본 전시회에서 세계 초공개된다.",
+   "cat": "장비",
+   "link": "https://www.sail-world.com/news/302500/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T17:06:00.000Z"
+  },
+  {
+   "title": "A Navigator's Nightmare",
+   "t_ko": "시드니-호바트 경기: 항해 선택 분석 - 함대의 동쪽 편향 항로",
+   "s_ko": "경기 함대가 현재 풍향선(rhumb line)의 동쪽에 머물러 있으며, 이는 서쪽의 약풍을 피하기 위한 항법 선택이다.\n이러한 항로 경향은 당분간 계속될 것으로 보인다.",
+   "cat": "항해술",
+   "link": "https://www.sail-world.com/news/302497/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T10:53:00.000Z"
+  },
+  {
+   "title": "Rolex Sydney Hobart: Concertina racing - Day 2",
+   "t_ko": "시드니-호바트 경기 2일차: 트리베카 로열 vs 인포트랙 치열한 선두 경쟁",
+   "s_ko": "트리베카 로열이 2일차 내내 선두를 유지했으나, 변동하는 고기압 영역으로 인포트랙에 의해 점차 따라잡히고 있다.\n해질녘 현재 두 메시 요트 간 거리는 5해리로 좁혀졌으며 양 선박이 서로 시야에 들어왔다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302481/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T10:34:00.000Z"
+  },
+  {
+   "title": "2026 RSHYR - How do you like your amoeba?",
+   "t_ko": "2026 롤렉스 시드니-호바트 경기: 변화하는 고기압 패턴과 아메바 형태 함대",
+   "s_ko": "2026 경기의 핵심은 변화하는 고기압 전이이며, 함대 형태가 아메바처럼 변화하고 있다.\n향후 가장 흥미로운 전이가 여전히 남아있으나, 현재 보이는 패턴들은 모델 및 예측 기반이다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302496/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T07:40:00.000Z"
+  },
+  {
+   "title": "Melbourne to Hobart race sets sail",
+   "t_ko": "2026 멜버른-호바트 경기 출발: 오션 레이싱 클럽 운항 개시",
+   "s_ko": "2026 멜버른-호바트 요트 경기가 오전 11시 30분 경고 신호로 시작되었다.\n해양 레이싱 클럽 오브 빅토리아(ORCV) 운항 담당자와 선원들이 성공적인 출발에 안도감을 드러냈다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302495/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-27T04:23:00.000Z"
+  },
+  {
+   "title": "Tribeca Loyal still out front in race to Hobart",
+   "t_ko": "시드니-호바트 경기: 트리베카 로열 계속 선두, 그린 케이프 동쪽 115해리 지점",
+   "s_ko": "이른 아침 시점에 트리베카 로열이 그린 케이프 동쪽 115해리 지점에서 시속 18노트로 항해하며 계속 선두를 유지했다.\n91척의 롤렉스 시드니-호바트 요트 경기 함대 중 경쟁 격차가 크지 않은 상황이다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302493/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-26T23:05:00.000Z"
+  },
+  {
+   "title": "Horses on the track to Hobart",
+   "t_ko": "2026 롤렉스 시드니-호바트 경기 시작: 91팀 참가",
+   "s_ko": "12월 26일 호주 시드니에서 628해리 거리의 2026 롤렉스 시드니-호바트 요트 경기가 시작되었고, 4척의 100피트 메시 요트(인포트랙, 팜 비치 XI, 트리베카 로열, 와일드 띵 100)가 선두를 다투고 있다.\n톰 슬링스비가 조종하는 트리베카 로열이 첫 표지점과 시드니 헤즈를 통과할 때 선두를 유지했으나 2017년 경기 기록 경신 가능성은 낮다는 평가다.\n다양한 사이즈의 91팀이 타터솔 컵 우승을 놓고 경쟁 중이며 최소 리버가 2025년 전체 우승자로서 방어전을 펼치고 있다.",
+   "cat": "레이스",
+   "link": "https://www.sailingscuttlebutt.com/2026/12/26/horses-on-the-track-to-hobart/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-12-26T19:46:32.000Z"
+  },
+  {
+   "title": "Visit Barton Marine at Boot Dusseldorf",
+   "t_ko": "바튼 마린(Barton Marine), 부트 뒤셀도르프 2027 전시회 참가",
+   "s_ko": "바튼 마린이 2027년 1월 23~31일 독일 뒤셀도르프의 부트 전시회에서 3,000개 이상의 덱 하드웨어 제품을 선보인다.",
+   "cat": "장비",
+   "link": "https://www.sail-world.com/news/302484/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-26T12:00:00.000Z"
+  },
+  {
+   "title": "【お知らせ】写真ダウンロード販売の一時停止について",
+   "t_ko": "벌크헤드재팬 사진 다운로드 판매 일시 중단, 결제 오류 발생",
+   "s_ko": "벌크헤드매거진 포토갤러리의 신용카드 결제 시스템에 구매금액과 다른 금액이 청구되는 불具合이 발생했다.\n안전을 고려해 사진 다운로드 판매를 현재 중단 중이며, 운영사에 원인 조사와 복구를 의뢰한 상태다.\n사진 구매를 원하는 사용자는 편집부에 직접 이메일 문의하면 개별 대응받을 수 있다.",
+   "cat": "기타",
+   "link": "https://bulkhead.jp/2026/12/119847/",
+   "source": "BULKHEAD JAPAN",
+   "lang": "ja",
+   "date": "2026-12-26T02:31:49.000Z"
+  },
+  {
+   "title": "92艇が出場。シドニーホバートヨットレース、26日スタート！",
+   "t_ko": "시드니-호바트 요트레이스 26일 개최, 92척 참가",
+   "s_ko": "12월 26일 호주의 전통 외양 요트레이스인 로렉스 시드니-호바트 요트레이스가 81회를 맞아 개최된다. 92척(해외팀 8척 포함)이 시드니에서 태즈메이니아 호바트까지 628해리를 경주한다.\n레이스 초반 2.5~3.5m의 너울이 예상되고, 중반부 10노트 이하의 불안정한 바람이 불 예정이며, 29일 이후 강풍이 가능성도 있다.\n2017년 기록한 1일 9시간 15분 24초의 최고 기록 보유팀 트리베카 로열(前 코만치)과 올림픽 금메달리스트 톰 슬링스비가 주목된다.",
+   "cat": "레이스",
+   "link": "https://bulkhead.jp/2026/12/119832/",
+   "source": "BULKHEAD JAPAN",
+   "lang": "ja",
+   "date": "2026-12-25T08:39:15.000Z"
+  },
+  {
+   "title": "Jammed furlers, GPS spoofing and drying anchorages: The sailing skills you read most in 2026",
+   "t_ko": "2026년 항해인들이 가장 많이 본 5가지 실용 항해술",
+   "s_ko": "GPS 스푸핑, 말린 정박지, 고장난 퓨러 등 크루징 선주들이 실제로 겪는 문제들을 다룬 가이드 기사들이 2026년 가장 큰 관심을 받았다.\n구체적인 기술 정보와 문제 해결 방법을 담은 실용 가이드가 선주 커뮤니티에서 높은 수요를 보였다.",
+   "cat": "항해술",
+   "link": "https://www.yachtingmonthly.com/sailing-skills/jammed-furlers-gps-spoofing-and-drying-anchorages-the-sailing-skills-you-read-most-in-2026-107299",
+   "source": "Yachting Monthly",
+   "lang": "en",
+   "date": "2026-12-24T06:01:37.000Z"
+  },
   {
    "title": "【パラオ】セーリングでつながる子どもたち。パラオの伝統カヌー体験会",
    "t_ko": "파라오 세일링 이벤트, 전통 카누와 함께 청소년 해양문화 확산",
@@ -61,6 +211,16 @@
    "source": "Sail-World",
    "lang": "en",
    "date": "2026-12-23T10:33:00.000Z"
+  },
+  {
+   "title": "I became the first British woman to sail the Northwest Passage solo (because the ice is disappearing!)",
+   "t_ko": "북서항로 솔로 항해 첫 성공한 영국 여성: 녹아가는 북극 빙하의 증거",
+   "s_ko": "엘라 히베트가 38피트 강철 케치 요트 예바를 조종하여 북서항로를 솔로로 항해한 첫 영국 여성이 되었다.\n기후변화로 북극 빙하가 급속 감소하면서 과거에는 불가능했던 항로가 가능해지는 현실을 목격했다.",
+   "cat": "기타",
+   "link": "https://www.yachtingmonthly.com/cruising/i-became-the-first-british-woman-to-sail-the-northwest-passage-solo-because-the-ice-is-disappearing-107269",
+   "source": "Yachting Monthly",
+   "lang": "en",
+   "date": "2026-12-23T06:28:33.000Z"
   },
   {
    "title": "Atlantic circuit options for sailors: Why more cruisers are sailing to Brazil",
@@ -173,6 +333,16 @@
    "date": "2026-12-22T06:21:50.000Z"
   },
   {
+   "title": "From creek-crawling trailer-sailers to classic cruisers: the best boats for exploring East Coast rivers",
+   "t_ko": "영국 동해안 강 크루징: 소형 트레일러 요트부터 클래식 크루저까지 추천 선박",
+   "s_ko": "영국 동해안 강 크루징에 적합한 45피트 미만의 중고 요트 선택 가이드를 제시한다.\n진흙 정박지, 얕은 수심, 소금 습지 등 동해안 특성에 맞는 선박 타입과 역사적 배경을 소개한다.",
+   "cat": "산업",
+   "link": "https://www.pbo.co.uk/boats/from-creek-crawling-trailer-sailers-to-classic-cruisers-the-best-boats-for-exploring-east-coast-rivers-108776",
+   "source": "PBO",
+   "lang": "en",
+   "date": "2026-12-22T05:34:13.000Z"
+  },
+  {
    "title": "フランスからスペインへ。編集長が最新IMOCAで大西洋を走ってきました",
    "t_ko": "최신 포일링 IMOCA 대서양 회항 완료, 1,543마일을 97시간 58분에 주파",
    "s_ko": "오션레이스 출전선 DMG MORI GLOBAL ONE이 프랑스 로리앙에서 스페인 아리칸테까지 회항했으며, 총 항해거리 1,543마일을 약 4일간에 완주했다.\n초일부터 30노트의 강풍 속에서 출항했고, 최고 선속 32.8노트, 최대 풍속 42.0노트의 조건에서 포일링 성능을 입증했다.\n최신 IMOCA의 선실 구조와 격심한 요동으로 인한 항해의 가혹성을 보여주는 사례다.",
@@ -181,166 +351,6 @@
    "source": "BULKHEAD JAPAN",
    "lang": "ja",
    "date": "2026-12-21T08:06:10.000Z"
-  },
-  {
-   "title": "València to host 2 consecutive World Championships",
-   "t_ko": "발렌시아, 2028-2029년 연속 세계 선수권 개최",
-   "s_ko": "발렌시아의 로얄 클럽 나우티코가 2028년 ORC 세계 선수권과 2029년 J80 세계 선수권을 연속으로 개최하기로 확정했다.\n두 대회 모두 각 클래스의 역사상 최고 수준의 대회가 되는 것을 목표로 하고 있다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/302400/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-20T22:41:00.000Z"
-  },
-  {
-   "title": "50th Palamós Christmas Race day 2",
-   "t_ko": "제50회 팔라모스 크리스마스 레이스: 2일차 전체 경기 진행",
-   "s_ko": "제50회 팔라모스 크리스마스 레이스 2일차에 전체 경기 프로그램이 진행되었다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/302408/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-20T22:29:03.000Z"
-  },
-  {
-   "title": "Viivi Moisio set to make a record",
-   "t_ko": "핀란드 선수 비이비 모이시오, 글로브 5.80 트랜셋 완주 예정",
-   "s_ko": "24세 핀란드 선수 비이비 모이시오가 12월 20일 오후(UTC-4) 늦게 앤티가의 글로브 5.80 트랜셋 피니시 라인을 통과할 것으로 예상된다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/302406/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-20T22:12:00.000Z"
-  },
-  {
-   "title": "ユース世界選手権閉幕。ILCA6男子・加原弦季が日本勢最高の4位",
-   "t_ko": "포르투갈 유스 세일링 월드컵 폐막, 일본 선수 4위 입상",
-   "s_ko": "12월 14~18일 포르투갈 빌라모우라에서 열린 2026 유스 세일링 월드컵에 63개국 432명이 참가했다.\n일본 선수 가하라 겐키가 ILCA6급 남자부에서 최종 레이스 2위를 기록, 종합 4위로 일본 선수 최고 성적을 거뒀다.\n대회 최종일은 강풍 조건에서 진행되었으며, 이탈리아가 3개 종목 금메달로 국가 종합 우승을 차지했다.",
-   "cat": "레이스",
-   "link": "https://bulkhead.jp/2026/12/119775/",
-   "source": "BULKHEAD JAPAN",
-   "lang": "ja",
-   "date": "2026-12-20T18:23:37.000Z"
-  },
-  {
-   "title": "6th ILCA Asian & Open Championships day 4",
-   "t_ko": "제6회 ILCA 아시아 선수권 대회: 최종 일정",
-   "s_ko": "태국 로열 바루나 요트클럽에서 개최된 제6회 ILCA 아시아 및 오픈 선수권 대회가 최종일을 맞이한다.\n4일간의 경쟁으로 여러 포디움 순위가 미결정 상태로 남아있다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/302405/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-20T13:38:00.000Z"
-  },
-  {
-   "title": "J/70 Winter Series in Turkiye - stage 1, day 2",
-   "t_ko": "터키 J/70 윈터 시리즈 1단계 2일차: 양호한 풍속 조건",
-   "s_ko": "텐저 국제컵 J/70 오픈 윈터 시리즈 2번째 경기일에 10-14노트의 양호한 풍속 조건이 조성됐다.\n해상 너울은 0.5-0.7미터 수준이었다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/302404/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-20T13:34:00.000Z"
-  },
-  {
-   "title": "Bavaria Yachtbau GmbH – банкрот",
-   "t_ko": "바바리아 요트바우 GmbH 파산 신청",
-   "s_ko": "독일 조선소 바바리아 요트바우가 투자자와의 협상 실패 후 파산 신청을 했다.\n8년 전에도 같은 위기를 겪었으나 당시는 구출되었지만, 이번에는 협상이 더 복잡해 불가능했다.",
-   "cat": "산업",
-   "link": "https://yachtrussia.com/news/2026/12/20/20261220-bavaria-yachtbau-gmbh--bankrot.html",
-   "source": "Yacht Russia",
-   "lang": "en",
-   "date": "2026-12-20T00:00:00.000Z"
-  },
-  {
-   "title": "WS не указ ORC",
-   "t_ko": "ORC, 국제올림픽위원회의 중립성 정책 변화에도 독자적 노선 유지",
-   "s_ko": "ORC(원해 레이싱 회의)는 2026년 11월 World Sailing의 정책 변화에 따르지 않기로 선언했다.\n국제올림픽위원회와 국제 세일링 연맹의 중립성 정책 폐지에도 불구하고 ORC는 자체 입장을 유지한다.",
-   "cat": "산업",
-   "link": "https://yachtrussia.com/news/2026/12/20/20261220-mok-ne-ukaz-orc.html",
-   "source": "Yacht Russia",
-   "lang": "en",
-   "date": "2026-12-20T00:00:00.000Z"
-  },
-  {
-   "title": "50th Palamós Christmas Race day 1",
-   "t_ko": "제50회 팔라모스 크리스마스 레이스: 개막일 과도한 바람",
-   "s_ko": "제50회 팔라모스 크리스마스 레이스 개막일에 과도한 바람이 주요 화제가 되었다.",
-   "cat": "기타",
-   "link": "https://www.sail-world.com/news/302396/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-19T22:03:05.000Z"
-  },
-  {
-   "title": "ORC supports Ukraine",
-   "t_ko": "ORC, 우크라이나 지지 성명 재확인 및 러시아·벨라루스 선수 출전 금지",
-   "s_ko": "국제 원해 레이싱 회의(ORC)가 2022년 3월 3일 입장을 재확인하며, 모든 ORC 챔피언십 이벤트에서 러시아와 벨라루스 선수, 팀, 경기 심판의 참가를 금지한다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/302345/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-19T11:22:00.000Z"
-  },
-  {
-   "title": "GSC joins Marine Mammal Advisory Group",
-   "t_ko": "해양 대형 생물과의 충돌 위험 감소를 위한 국제 협력",
-   "s_ko": "싱글핸드 챌린지(GSC)가 해양 대형 생물 자문 그룹(MMAG) 코호트에 참여했다.\n해양 대형 생물 조우에 대한 이해를 높이고 해상 충돌 위험을 줄이는 협력에 중점을 두고 있다.",
-   "cat": "안전",
-   "link": "https://www.sail-world.com/news/302311/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-19T10:52:00.000Z"
-  },
-  {
-   "title": "6th ILCA Asian & Open Championships day 3",
-   "t_ko": "제6회 ILCA 아시아 선수권 3일차: 기상 변화 속 경기 진행",
-   "s_ko": "육상의 회의론자들이 폭풍이 몰려온다고 예상하고 바람이 약해질 것으로 예상했으나, 경기 위원회는 이를 불식시켰다.\n레이스 오피셜들이 변화하는 기상을 정확히 읽고 함대를 적절히 출발시켰다.",
-   "cat": "항해술",
-   "link": "https://www.sail-world.com/news/302389/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-19T10:49:00.000Z"
-  },
-  {
-   "title": "Italy top nation at Youth Sailing Worlds",
-   "t_ko": "2026 청소년 세일링 세계 선수권: 이탈리아 국가 우승, 금메달 3개 획득",
-   "s_ko": "2026 청소년 세일링 세계 선수권(12월 14-18일, 포르투갈 빌라모우라)에서 11명의 세계 챔피언이 탄생했으며, 55개국에서 432명의 선수와 152명의 코치가 참가했다.\n이탈리아가 국가 대상을 획득했으며, 여성 윈드서핑 금메달리스트 메데아 팔치오니는 모든 경기에서 승리했다.",
-   "cat": "레이스",
-   "link": "https://www.sailingscuttlebutt.com/2026/12/18/italy-top-nation-at-youth-sailing-worlds-2/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-12-18T15:30:11.000Z"
-  },
-  {
-   "title": "Boats built to survive: how the 2026 fleet prepared for the Golden Globe Race",
-   "t_ko": "2026 골든글로브 레이스 함대의 기술적 준비: 단축된 마스트와 맞춤형 구조",
-   "s_ko": "2026 골든글로브 레이스의 16명 선수들이 사용한 10가지 GGR 승인 모델이 있다.\n단축된 마스트에서 맞춤형 도그하우스까지 예상 외의 기술적 세부사항들이 싱글핸드 선수들의 준비를 도왔다.",
-   "cat": "장비",
-   "link": "https://www.yachtingmonthly.com/boat-events/golden-globe-race/how-the-2026-fleet-prepared-for-the-golden-globe-race-107357",
-   "source": "Yachting Monthly",
-   "lang": "en",
-   "date": "2026-12-18T06:00:08.000Z"
-  },
-  {
-   "title": "Replacing a snapped through hull while the boat is still afloat",
-   "t_ko": "부유 상태에서 관통형 구멍 피팅 교체하기",
-   "s_ko": "스킨 피팅이 부러진 후 1,000파운드의 양육비(드라이도크 비용)를 피하기 위해 선주가 보트를 띄운 상태에서 관통형 구멍을 교체하는 독창적인 방법을 고안했다.\n새로운 Groco 씨콕을 기존 관통형 구멍 개구부 위에 설치하는 방식으로 진행됐다.",
-   "cat": "정비",
-   "link": "https://www.pbo.co.uk/expert-advice/replacing-a-snapped-through-hull-while-the-boat-is-still-afloat-108721",
-   "source": "PBO",
-   "lang": "en",
-   "date": "2026-12-18T05:35:00.000Z"
-  },
-  {
-   "title": "Golden Globe: Leader to enters Pacific",
-   "t_ko": "2026-27 골든글로브 레이스: 선두 선수 태평양 진입",
-   "s_ko": "레이스 리더 다미엔 길루(프랑스)가 뉴질랜드 남단 스튜어트 아일랜드에 접근 중이며, 일일 진행거리는 147마일이다.\n30노트의 추종풍과 40노트 돌풍 속에서 최대 13노트 속도로 서핑하고 있으며, 스튜어트 아일랜드를 밤새 돌아 태평양 진입이 예상된다.",
-   "cat": "레이스",
-   "link": "https://www.sailingscuttlebutt.com/2026/12/17/golden-globe-leader-to-enters-pacific/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-12-17T18:11:31.000Z"
   }
  ]
 }

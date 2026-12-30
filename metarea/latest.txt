@@ -1,8 +1,8 @@
-워크플로: collect-metarea (metarea) #309
+워크플로: collect-metarea (metarea) #310
 결과: success
-커밋: df3eb38 collect-metarea
-시작: 2026-12-30T17:08:50Z · 끝: 2026-12-30T17:09:09Z
-주소: https://github.com/HyunmookKim/baetnil/actions/runs/52799098871
+커밋: 8e2fe1d collect-metarea
+시작: 2026-12-30T23:47:16Z · 끝: 2026-12-30T23:47:46Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/52864861132
 
 ── 작업: collect → success
   1. Set up job → success

@@ -1,7 +1,167 @@
 {
- "updated": "2026-12-28T00:21:16.817Z",
- "candidates": 59,
+ "updated": "2026-12-31T01:23:27.857Z",
+ "candidates": 66,
  "items": [
+  {
+   "title": "America One Racing Performance Report",
+   "t_ko": "America One Racing 2026 연간 보고서: 미국 엘리트 요트인 양성 프로그램 성과",
+   "s_ko": "America One Racing은 미국 엘리트 요트 선수의 최대 개인 재정 지원자로서 2026년 3년 반의 팀 구축 성과를 발표했다.\nA1R 선수들이 최고 수준에서 우승하고 차세대 미국 세일링 챔피언으로 발전하고 있으며, 경기장 외에도 전문성 기준을 확립했다.\nA1R은 세일링의 다양한 분야에서 우수성에 중점을 두는 종합 고성능 항해 프로그램으로 성숙했다.",
+   "cat": "산업",
+   "link": "https://www.sailingscuttlebutt.com/2026/12/30/america-one-racing-performance-report-9/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-12-31T00:24:06.000Z"
+  },
+  {
+   "title": "New Year Honours for six RNLI lifesavers",
+   "t_ko": "RNLI 자원봉사자 6명, 왕실 신년 영예상 수상 — 총 141년 봉사",
+   "s_ko": "영국 왕립 구명정 협회(RNLI) 자원봉사자와 직원 6명이 국왕 신년 영예상에 선정됐다.\n수상자들의 누적 봉사 기간은 141년이다.",
+   "cat": "안전",
+   "link": "https://www.sail-world.com/news/302553/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-30T22:30:00.000Z"
+  },
+  {
+   "title": "AC Recon: Dec 29-30 - Luna Rossa damage boat",
+   "t_ko": "Luna Rossa AC75 크래들에서 손상 — 크리스마스 휴무 후 테스트 재개",
+   "s_ko": "이탈리아 도전팀 Luna Rossa의 AC75가 크래들에서 리프트오프 중 손상을 입었다.\n크리스마스와 신년 사이 2일간 테스트 항해 후 추가 5일 테스트 중 발생했다.",
+   "cat": "사고",
+   "link": "https://www.sail-world.com/news/302555/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-30T21:42:00.000Z"
+  },
+  {
+   "title": "About what lies over the horizon",
+   "t_ko": "Samantha Davies, 2027 Ocean Race 일곱 번째 도전: '수평선 너머를 향한 이유'",
+   "s_ko": "Samantha Davies는 2027년 1월 17일 시작하는 Ocean Race 2027에서 일곱 번째로 세계 일주 경기에 나간다.\nLinkedIn 글에서 늘어가는 나이에도 계속하는 이유를 팀워크, 개인적 소명, 특별한 기회라 설명했다.",
+   "cat": "산업",
+   "link": "https://www.sailingscuttlebutt.com/2026/12/30/about-what-lies-over-the-horizon/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-12-30T15:30:41.000Z"
+  },
+  {
+   "title": "19th Euromarina Optimist Trophy Preview",
+   "t_ko": "2027 Euromarina Optimist Trophy 프리뷰: 24개국 257명 참가 예정",
+   "s_ko": "2027년 1월 28~31일 열리는 youth sailing regatta는 국제 선수 257명, 스페인 선수 146명이 등록했다.\n국제 youth sailing 선도 대회 중 하나로 위치가 확고하다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302551/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-30T15:30:15.000Z"
+  },
+  {
+   "title": "World’s perfect 600-mile offshore race?",
+   "t_ko": "Aegean 600: 그리스 에게 해 605해리 오프쇼어 레이스, '세계 완벽한 600해리 경기' 추천",
+   "s_ko": "Aegean 600은 아테네 남부를 출발·도착하는 그리스 에게 해 섬들을 도는 605해리 루프 경기다.\n2026년 경기는 '진정한 오프쇼어 경기 모험'으로 평가받았고, 참가자들은 재참가를 약속했다.\nFastnet, Sydney Hobart, Newport-Bermuda, Middle Sea Race와 함께 '그랜드 슬램' 600해리 경기의 위치 추구 중이다.",
+   "cat": "레이스",
+   "link": "https://www.sailingscuttlebutt.com/2026/12/30/worlds-perfect-600-mile-offshore-race/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-12-30T14:50:47.000Z"
+  },
+  {
+   "title": "Ericsson 4 (now L4) on the market",
+   "t_ko": "Ericsson 4(현재 L4): Volvo Open 70 최고의 클래식 경기요트 판매 중",
+   "s_ko": "Ericsson 4는 가장 성공적이고 오래 항해된 Volvo Open 70 요트로 평가받는다.\nVolvo Ocean Race 우승, 여러 기록 수립, 고수준 원양 경기에서의 지속적 경쟁력이 특징이다.",
+   "cat": "산업",
+   "link": "https://www.sail-world.com/news/302545/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-30T10:21:00.000Z"
+  },
+  {
+   "title": "海からはじまる小さな冒険！セーリングキャンプ in 座間味 2026",
+   "t_ko": "오키나와 좌간미 세일링 캠프, 악천후로 첫날 일정 변경",
+   "s_ko": "12월 26~29일 오키나와 좌간미섬에서 열린 세일링 캠프 첫날, 악천후로 인해 페리가 결항하면서 나하시 체육관으로 장소 변경.\n어린이 22명과 대학생 리더 12명이 참여했으며, 로프 작업과 폐기물 세일을 업사이클링하는 워크숍 진행.\n다음날 좌간미섬 도착을 목표로 일정 조정.",
+   "cat": "기타",
+   "link": "https://bulkhead.jp/2026/12/119853/",
+   "source": "BULKHEAD JAPAN",
+   "lang": "ja",
+   "date": "2026-12-30T09:37:06.000Z"
+  },
+  {
+   "title": "Sailing the shipping forecast: Shannon, Rockall & back into Malin",
+   "t_ko": "항해 가이드: BBC 쉽포캐스트 100주년 기념 아일랜드 북서부 해역(Shannon, Rockall, Malin)",
+   "s_ko": "BBC 쉽포캐스트 100주년을 맞아 아일랜드 서부 해안 순항 경로를 소개한다.\nShannon 해역은 코크 비어라 반도부터 갤웨이 클리프든 베이까지, Rockall은 메이요 에리스 헤드까지, Malin은 도네골 해안을 포함한다.\n험준한 아일랜드 서부 해안(와일드 애틀란틱 웨이)은 많은 보호된 만과 섬이 있지만 항해 난이도가 높다.",
+   "cat": "항해술",
+   "link": "https://www.yachtingmonthly.com/cruising/cruising-guides/sailing-the-shipping-forecast-shannon-rockall-back-into-malin-107316",
+   "source": "Yachting Monthly",
+   "lang": "en",
+   "date": "2026-12-30T06:28:00.000Z"
+  },
+  {
+   "title": "18 Footers Head to New Zealand",
+   "t_ko": "호주 18 Footers 리그, 15년 만에 뉴질랜드 국제 경기 참가 — 1월 7~10일 오클랜드",
+   "s_ko": "호주 18 Footers League 팀들이 15년 만에 국제 18 Footer 레가타에 참가한다.\nBrisbane 18 Footers 클럽과 독일 팀도 함께 참가한다.\n2027년 1월 7~10일 오클랜드에서 개최된다.",
+   "cat": "레이스",
+   "link": "https://www.sail-world.com/news/302540/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-30T05:31:00.000Z"
+  },
+  {
+   "title": "Best of PBO 2026: The practical advice you loved most this year",
+   "t_ko": "2026 PBO 독자가 사랑한 실용 조언: 리튬 배터리·선체 수리·계류 로프",
+   "s_ko": "리튬이온 배터리 운용, 화장실 악취 제거, 선체 응급 누수 차단, DIY 계류 로프 제작이 2026년 PBO 독자들이 가장 많이 본 실용 기사였다.\n베르뮤다 돛과 갈프 돛의 역사 및 성능 비교도 주요 관심 기사였다.\nShrimper와 Adventure 같은 같은 선체의 다른 돛 설치 비교 테스트도 포함됐다.",
+   "cat": "정비",
+   "link": "https://www.pbo.co.uk/news/best-of-pbo-2026-the-practical-advice-you-loved-most-this-year-109112",
+   "source": "PBO",
+   "lang": "en",
+   "date": "2026-12-30T05:29:01.000Z"
+  },
+  {
+   "title": "Reflections on a remarkable year",
+   "t_ko": "2027 America's Cup 프리미너리 레가타 성공: 2027년 역대급 대회 준비 완료",
+   "s_ko": "America's Cup Partnership CEO Marzio Perrelli는 2026년 카글리아리와 나폴리 프리미너리 레가타가 2027년 경기의 기초를 다졌다고 평가했다.\n두 대회 모두 경기 품질이 높았고, 이탈리아 대중의 열정이 높았으며, 국제 팀들이 환영받았다.\n대회 운영 경험을 얻으면서 America's Cup을 대중에게 더 가깝게 만들었다.",
+   "cat": "레이스",
+   "link": "https://www.sailingscuttlebutt.com/2026/12/29/reflections-on-a-remarkable-year/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-12-29T19:42:01.000Z"
+  },
+  {
+   "title": "Top boat launch stories of 2026",
+   "t_ko": "2026년 요트 디자인 주요 뉴스: 포일 슈퍼요트부터 40노트 트리마란까지",
+   "s_ko": "2026년 요트 설계는 IMOCA 영감의 크루징 요트, 내장 속도 제한 포일 슈퍼요트, 40노트 크루징 트리마란 등으로 변혁적이었다.\nYachting World 독자들이 가장 주목한 다섯 가지 요트 설계 뉴스를 선정했다.",
+   "cat": "산업",
+   "link": "https://www.sailingscuttlebutt.com/2026/12/29/top-boat-launch-stories-of-2026/",
+   "source": "Scuttlebutt",
+   "lang": "en",
+   "date": "2026-12-29T19:18:33.000Z"
+  },
+  {
+   "title": "Quantum Sails Best of 2026",
+   "t_ko": "Quantum Sails 2026: 리그전부터 순항 돛까지 5가지 혁신 개발",
+   "s_ko": "Quantum Sails는 2026년 경기 대회, 원양 항해, 주말 크루징에서 얻은 실제 피드백을 돛 설계에 반영했다.\n장시간 항해 후 더 쉽게 접을 수 있는 크루징 돛, 더 오래 형태를 유지하는 경기 돛 등이 개선됐다.\n다섯 가지 주요 2026년 돛 라인업 개발 사항을 소개한다.",
+   "cat": "장비",
+   "link": "https://www.sail-world.com/news/302531/?source=rss",
+   "source": "Sail-World",
+   "lang": "en",
+   "date": "2026-12-29T12:00:00.000Z"
+  },
+  {
+   "title": "Best of PBO 2026: The sailing adventures you loved most this year",
+   "t_ko": "2026 PBO 독자가 사랑한 항해 모험: 마이크로요트·지속가능 개조·위기 대응",
+   "s_ko": "PBO 2026 인기 기사는 마이크로요트 모험, 야심 찬 항해, 지속가능한 개조, 위기 관리 등을 다뤘다.\nAndrew Bedwell이 세계 최소 보트 대서양 횡단 신기록 도전을 위해 광범위한 해상 시운전을 수행했다.\n첫 보트 Big C가 운반 중 손상되자 재도전을 시도했다.",
+   "cat": "산업",
+   "link": "https://www.pbo.co.uk/news/best-of-pbo-2026-the-sailing-adventures-you-loved-most-this-year-108958",
+   "source": "PBO",
+   "lang": "en",
+   "date": "2026-12-29T06:45:15.000Z"
+  },
+  {
+   "title": "Understanding Thunderstorms: An expert guide",
+   "t_ko": "뇌우 이해하기: RYA 기상 핸드북의 항해자 가이드",
+   "s_ko": "뇌우는 낙뢰(드물지만), 돌풍, 우박 등으로 위험하며, 대기 불안정이 원인이다.\n누적운이 커지면서 뇌우나 강한 스콜이 발생하고, 강풍 전선이 빠르게 도착해 돛을 줄일 시간이 거의 없다.\n강풍은 단기간이지만 폭력적이며 곧 호우와 풍속 약화로 이어진다.",
+   "cat": "안전",
+   "link": "https://www.yachtingmonthly.com/sailing-skills/understanding-thunderstorms-an-expert-guide-107308",
+   "source": "Yachting Monthly",
+   "lang": "en",
+   "date": "2026-12-29T06:37:27.000Z"
+  },
   {
    "title": "M2H - Light winds and tight competition",
    "t_ko": "멜버른-호바트 경기: 약풍과 안개 속 함대 양분, 카디바라 선두 확대",
@@ -151,206 +311,6 @@
    "source": "Yachting Monthly",
    "lang": "en",
    "date": "2026-12-24T06:01:37.000Z"
-  },
-  {
-   "title": "【パラオ】セーリングでつながる子どもたち。パラオの伝統カヌー体験会",
-   "t_ko": "파라오 세일링 이벤트, 전통 카누와 함께 청소년 해양문화 확산",
-   "s_ko": "파라오 세일링연맹이 12월 19일 가라르드주 쿠아비즈비치에서 개최한 행사에 약 25명이 참가했으며, 전통 카누 4척과 옵티미스트급 4척을 준비했다.\n당일 8~15노트의 연안풍 조건에서 오전에 세일링 체험, 오후에 미니 레이스를 진행했으나, 풍황과 시간 관계상 전통 카누만 사용했다.\n아시아 태평양 지역 세일링 보급 사례로서 현지 청소년들이 현대 세일링과 전통 해양문화를 함께 경험하는 프로그램이 운영 중이다.",
-   "cat": "산업",
-   "link": "https://bulkhead.jp/2026/12/119811/",
-   "source": "BULKHEAD JAPAN",
-   "lang": "ja",
-   "date": "2026-12-23T23:09:08.000Z"
-  },
-  {
-   "title": "America’s Cup: Australia reveals AC75",
-   "t_ko": "호주팀, 2027년 아메리카스컵 AC75 '얀두' 공개",
-   "s_ko": "호주팀이 2027년 나폴리 아메리카스컵에서 경주할 AC75 '얀두'를 공개했다. 이 요트는 2021년 뉘질랜드가 오클랜드에서 우승한 'Te Rehutai'를 두 팀의 설계 파트너십으로 개조한 것이다.\n배는 1월 말 나폴리에 도착 예정이며, 호주팀 70명과 가족들이 2027년 초 나폀 이주해 3월 초 첫 항해를 계획 중이다.",
-   "cat": "산업",
-   "link": "https://www.sailingscuttlebutt.com/2026/12/23/americas-cup-australia-reveals-ac75/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-12-23T21:02:32.000Z"
-  },
-  {
-   "title": "56th Trofeo Princesa Sofia Mallorca opens entries",
-   "t_ko": "2027 트로페오 프린세사 소피아 말로르카: 출전 접수 시작",
-   "s_ko": "올림픽 세일링 주요 대회인 56회 트로페오 프린세사 소피아가 2027년 3월 26일부터 4월 3일까지 팔마만에서 개최되며 세일링 그랜드슬램의 개막전이다.\n참가자 모집이 시작되었다.\n아시아 선주들도 참가할 수 있는 국제 대회 일정을 미리 확인할 수 있다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/302463/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-23T18:46:43.000Z"
-  },
-  {
-   "title": "Marblehead to Halifax Race starts in 200 days",
-   "t_ko": "마블헤드-할리팩스 오션 레이스 200일 카운트다운: 조기 등록 선주 10명",
-   "s_ko": "2027년 7월 11일 출발하는 41회 마블헤드-할리팩스 오션 레이스 개최까지 200일이 남았다.\n조기 등록 가격을 활용하려는 10명의 선장이 이미 참가 신청했다.\n북대서양 원양 경기 준비 선주들이 사전 계획을 세울 수 있다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/302462/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-23T18:40:58.000Z"
-  },
-  {
-   "title": "Venice–Istanbul Race updates route and classes",
-   "t_ko": "베네치아-이스탄불 레이스: 항로와 클래스 구조 대폭 개편",
-   "s_ko": "베네치아의 고대 해상 항로를 따르는 베네치아-이스탄불 세일링 레이스가 코스와 스포츠 구조를 중대하게 변경하고 있다.\n역사 문화 프로젝트로 출발한 이 대회의 경기 규정이 개선되고 있다.\n해외 원양 대회 참가 계획을 세우는 선주들이 주의 깊게 볼 필요가 있다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/302455/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-23T11:43:57.000Z"
-  },
-  {
-   "title": "Youth Worlds charts a more sustainable course",
-   "t_ko": "2026 청소년 세일링 세계선수권: 더 지속가능한 항로를 개척하다",
-   "s_ko": "포르투갈 빌라모우라에서 열린 2026 청소년 세일링 세계선수권에서 추진된 지속가능성 개선 방안들이 향후 국제 대회의 모범이 될 것으로 기대되고 있다.\n월드 세일링 지속가능성 담당자 알레한드로 바콧 타마요가 그 성과를 평가했다.\n대규모 세일링 이벤트 개최 시 환경 고려 추세를 보여준다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/302456/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-23T10:33:00.000Z"
-  },
-  {
-   "title": "I became the first British woman to sail the Northwest Passage solo (because the ice is disappearing!)",
-   "t_ko": "북서항로 솔로 항해 첫 성공한 영국 여성: 녹아가는 북극 빙하의 증거",
-   "s_ko": "엘라 히베트가 38피트 강철 케치 요트 예바를 조종하여 북서항로를 솔로로 항해한 첫 영국 여성이 되었다.\n기후변화로 북극 빙하가 급속 감소하면서 과거에는 불가능했던 항로가 가능해지는 현실을 목격했다.",
-   "cat": "기타",
-   "link": "https://www.yachtingmonthly.com/cruising/i-became-the-first-british-woman-to-sail-the-northwest-passage-solo-because-the-ice-is-disappearing-107269",
-   "source": "Yachting Monthly",
-   "lang": "en",
-   "date": "2026-12-23T06:28:33.000Z"
-  },
-  {
-   "title": "Atlantic circuit options for sailors: Why more cruisers are sailing to Brazil",
-   "t_ko": "대서양 횡단 항로 선택: 더 많은 크루저들이 브라질로 향하는 이유",
-   "s_ko": "케이프베르데와 브라질을 경유하는 대체 대서양 항로가 더 짧은 항해 구간, 유리한 해류, 열대 섬들을 제공한다.\n기존 카나리 제도 경유 항로보다 항해 계획 선택지가 늘어나고 있다.\n크루징 선주들이 항해 안전과 편의성을 고려할 때 활용할 수 있는 항로 정보다.",
-   "cat": "항해술",
-   "link": "https://www.yachtingworld.com/special-reports/atlantic-circuit-options-for-sailors-why-more-cruisers-are-sailing-to-brazil-165118",
-   "source": "Yachting World",
-   "lang": "en",
-   "date": "2026-12-23T06:00:32.000Z"
-  },
-  {
-   "title": "From flowerbed wreck to race winner: Rebuilding a Jack Chippendale National 12 dinghy",
-   "t_ko": "화단 폐허에서 경기 우승자로: 국립 12급 디팅기 복원기",
-   "s_ko": "1957년식 내셔널 12급 디팅기 '마지'를 25년 이상 방치된 정원에서 발견해 완전히 복원한 선주의 사례다.\n썩은 갑판, 침수된 선체, 부식된 부품들을 하나씩 되살려 현재 경기에 출전시키는 과정을 거쳤다.\n오래된 요트 복원 시 구조적 문제 대응과 부품 복구의 실제 사례를 보여준다.",
-   "cat": "정비",
-   "link": "https://www.pbo.co.uk/boats/from-flowerbed-wreck-to-race-winner-rebuilding-a-jack-chippendale-national-12-dinghy-108791",
-   "source": "PBO",
-   "lang": "en",
-   "date": "2026-12-23T05:05:47.000Z"
-  },
-  {
-   "title": "Carl's 40th Sydney Hobart",
-   "t_ko": "칼 크래포드, 로렉스 시드니-호바트 40회 연속 출전",
-   "s_ko": "12월 26일 칼 크래포드가 크리스 데어의 GP42 '앰비션'을 타고 40회째 롤렉스 시드니-호바트 요트 레이스에 출전한다.\n아들 벤이 세 번째로 함께 타게 된다.\n오스트레일리아 대표 원양 레이스의 올해 출전자 현황이다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/302450/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-23T02:34:26.000Z"
-  },
-  {
-   "title": "Five exciting new performance yachts",
-   "t_ko": "5가지 신형 고성능 요트: 미니부터 75피트 카본까지 다양한 혁신",
-   "s_ko": "21피트 폴링 미니부터 75피트 카본 성능형 크루저까지 아드미럴스컵 부활에 힘입어 근해 민첩성과 원양 지구력을 균형지은 새로운 경기용 보트 세대가 출현했다.\n핀로-콩크, 마크 롬바드, 라이셀/퍼프의 목적제작형 IRC 경기용 보트들과 아메리카스컵, 이모카 기술이 소형 선박으로 흘러내려 대서양 횡단 폴링 성능까지 추구하고 있다.\n고성능 설계 범위가 모든 선급에서 확대되고 있다.",
-   "cat": "산업",
-   "link": "https://www.sailingscuttlebutt.com/2026/12/22/five-exciting-new-performance-yachts/",
-   "source": "Scuttlebutt",
-   "lang": "en",
-   "date": "2026-12-22T21:03:46.000Z"
-  },
-  {
-   "title": "McIntyre ALMA Globe 5.80 Transat makes history",
-   "t_ko": "맥인타이어 ALMA 글로브 5.80 트랜샛: 소형 솔로 요트의 역사적 성과",
-   "s_ko": "제4회 맥인타이어 ALMA 글로브 5.80 트랜샛이 솔로 항해 부문에서 역사적 기록을 세우고 있으며 경쟁이 치열하게 전개 중이다.\n소형 외양 경기용 요트들이 설계 목표대로 성능을 발휘하고 있다.\n솔로 원양 항해 선주들이 소형 경기용 요트의 실제 능력을 평가할 참고 자료가 된다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/302444/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-22T18:47:39.000Z"
-  },
-  {
-   "title": "Challenger announced for Admiral's Cup 2027",
-   "t_ko": "2027 어드미럴스컵 25회: 피사 요트클럽이 도전팀 선언",
-   "s_ko": "이탈리아 피사 요트클럽 레푸블리카 마리나라가 올해 25회 어드미럴스컵 참가를 공식 선언했다.\n로얄 오션 레이싱 클럽이 주최하는 이 양년 팀 경기에 새로운 도전팀이 등록되었다.\n국제 주요 경기의 참가 팀 현황을 파악할 수 있다.",
-   "cat": "레이스",
-   "link": "https://www.sail-world.com/news/302445/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-22T18:36:00.000Z"
-  },
-  {
-   "title": "The Ocean Race is set for lift off in January 2027",
-   "t_ko": "더 오션 레이스 2027년 1월 개시: 첫 구간 14,000해리 기록경신",
-   "s_ko": "2027년 1월 스페인 알리칸테에서 시작되는 더 오션 레이스의 첫 번째 구간이 14,000해리의 기록적 거리로 설정되었다.\n알리칸테 워터프론트 오션 라이브 파크에서 10일간 무료 행사와 프리뷰 쇼가 예정되어 있다.\n원양 항해 참가 선주들이 대형 국제 대회의 일정과 규모를 파악할 수 있다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/302442/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-22T15:15:34.000Z"
-  },
-  {
-   "title": "Wong & Kong break new ground for Hong Kong sailing",
-   "t_ko": "홍콩 선수 웡·콩 듀오, 세일링 역사 새로 쓰다",
-   "s_ko": "맥칼리 웡과 클로이 콩이 포르투갈 빌라모우라에서 역사적 성과를 거두며 홍콩 세일링의 새로운 경지를 개척했다.\n아시아 선수단이 국제 주요 대회에서 주목받고 있다.\n아시아 세일링 발전 현황을 반영한다.",
-   "cat": "산업",
-   "link": "https://www.sail-world.com/news/302437/?source=rss",
-   "source": "Sail-World",
-   "lang": "en",
-   "date": "2026-12-22T15:08:00.000Z"
-  },
-  {
-   "title": "【MINI2027】自分の弱さと向き合った2026年。ミニ6.50挑戦記",
-   "t_ko": "미니 6.50 프로토타입 도전기, 2026 시즌 준우승과 심리 관리의 교훈",
-   "s_ko": "DMG MORI 세일링아카데미 선수가 미니 6.50 프로토타입 부문 연간 순위 준우승을 거둔 2026 시즌을 돌아보며, 중반 경기에서 2시간 수면 부족, 조류 오독으로 6시간 정박, 연속 미입상으로 인한 심리 위축을 겪었다고 밝혔다.\n자신감 상실이 준비 소홀, 의사결정 지연으로 이어지는 악순환을 경험했으며, 특히 풍황 변화 판단 시 피로로 인한 보수적 선택이 성적 악화의 주요 원인이었다.\n대규모 지원 프로젝트에서 심리 회복과 의욕 유지의 중요성을 강조하는 사례다.",
-   "cat": "레이스",
-   "link": "https://bulkhead.jp/2026/12/119753/",
-   "source": "BULKHEAD JAPAN",
-   "lang": "ja",
-   "date": "2026-12-22T07:04:47.000Z"
-  },
-  {
-   "title": "Offshore weapons and carbon flyers: 5 exciting new performance yachts",
-   "t_ko": "오프쇼어 무기와 카본 고속 요트: 5가지 신형 고성능 모노헐",
-   "s_ko": "21피트 폴링 미니부터 75피트 카본 성능형 크루저까지 아드미럴스컵 부활로 촉발된 차세대 듀얼펄포스 경기용 보트 설계 추세가 나타나고 있다.\n핀로-콩크, 마크 롬바드, 라이셀/퍼프 등 설계사들의 새 모델들이 아메리카스컵과 이모카 기술을 소형 선박으로 확산시키고 있다.\n현대 해양 건축의 경계 확장 방향을 보여준다.",
-   "cat": "산업",
-   "link": "https://www.yachtingworld.com/yachts-and-gear/offshore-weapons-and-carbon-flyers-5-exciting-new-performance-yachts-164989",
-   "source": "Yachting World",
-   "lang": "en",
-   "date": "2026-12-22T06:36:19.000Z"
-  },
-  {
-   "title": "‘It was simply impossible to lift him’: What a real-life river rescue taught me about panic and survival",
-   "t_ko": "요트 승무원이 겪은 실제 익수자 구조: 패닉 상황에서의 생존",
-   "s_ko": "남튼 근처 강에서 항해 중 야간에 물 속 조난자를 발견한 요트 선원들이 구조 시도 중 익수자를 배 위로 올리는 것이 거의 불가능했던 상황을 경험했다.\n승무원들은 익수자를 안전하게 구조하기 위한 실제 대응 방법과 한계를 깨달았다.\n선주와 승무원이 사전에 익수 구조 절차와 체력 한계를 이해하는 것이 중요함을 보여준다.",
-   "cat": "안전",
-   "link": "https://www.yachtingmonthly.com/sailing-skills/it-was-simply-impossible-to-lift-him-what-a-real-life-river-rescue-taught-me-about-panic-and-survival-107258",
-   "source": "Yachting Monthly",
-   "lang": "en",
-   "date": "2026-12-22T06:21:50.000Z"
-  },
-  {
-   "title": "From creek-crawling trailer-sailers to classic cruisers: the best boats for exploring East Coast rivers",
-   "t_ko": "영국 동해안 강 크루징: 소형 트레일러 요트부터 클래식 크루저까지 추천 선박",
-   "s_ko": "영국 동해안 강 크루징에 적합한 45피트 미만의 중고 요트 선택 가이드를 제시한다.\n진흙 정박지, 얕은 수심, 소금 습지 등 동해안 특성에 맞는 선박 타입과 역사적 배경을 소개한다.",
-   "cat": "산업",
-   "link": "https://www.pbo.co.uk/boats/from-creek-crawling-trailer-sailers-to-classic-cruisers-the-best-boats-for-exploring-east-coast-rivers-108776",
-   "source": "PBO",
-   "lang": "en",
-   "date": "2026-12-22T05:34:13.000Z"
-  },
-  {
-   "title": "フランスからスペインへ。編集長が最新IMOCAで大西洋を走ってきました",
-   "t_ko": "최신 포일링 IMOCA 대서양 회항 완료, 1,543마일을 97시간 58분에 주파",
-   "s_ko": "오션레이스 출전선 DMG MORI GLOBAL ONE이 프랑스 로리앙에서 스페인 아리칸테까지 회항했으며, 총 항해거리 1,543마일을 약 4일간에 완주했다.\n초일부터 30노트의 강풍 속에서 출항했고, 최고 선속 32.8노트, 최대 풍속 42.0노트의 조건에서 포일링 성능을 입증했다.\n최신 IMOCA의 선실 구조와 격심한 요동으로 인한 항해의 가혹성을 보여주는 사례다.",
-   "cat": "장비",
-   "link": "https://bulkhead.jp/2026/12/119789/",
-   "source": "BULKHEAD JAPAN",
-   "lang": "ja",
-   "date": "2026-12-21T08:06:10.000Z"
   }
  ]
 }

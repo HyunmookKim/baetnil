@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-30T01:43:24.314Z",
+ "updated": "2026-12-31T01:24:53.735Z",
  "gov": [
+  {
+   "title": "진도 선박 충돌로 유출된 기름, 제주 해변까지 덮쳤다…해양오염 피해 확산",
+   "press": "해사신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rdDdMMDZpLWZMaWNjY3AxM1h4MnBSQjJzZFRTM29YWTJ6VGxMRldYY2h3dFoyR1lIVU9GX3Z5TE85V2RDZ1RvLUY4RXNXSm8zMVNaM3VlZ1NlM0I0emVWVWF6U3dvanNnMjZJ?oc=5",
+   "source": "해양안전",
+   "date": "2026-12-31T01:01:00.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "해수부, 해양수산 신기술 8건 인증…AI 어선 모니터링·전기추진 기술 포함",
+   "press": "해사신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JV3A2SkJxNHpEc05rVHAxaDRJdmZQNUxXOVBQQVBJT1hhUldzUVZPZWhvWUpXUE9QZkVOa3lrSm1xUUU3TE9IQmV5clJGY1E1RVNYdnlMbk1KNnJ4Y3hrb2JKSzhZU0RTRDRn?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-31T00:55:05.000Z",
+   "cat": "산업"
+  },
+  {
+   "title": "여수해경, 여수 해양사고 42% 늘었지만 인명피해 85% 감소… 예방이 관건",
+   "press": "전남타임스",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IdWo2eTJLWmFNcHE5QjNDWUlPcGlUR3lLRVJJU3pnVlpZVEJwTkJpTnZBZ2xQZ3RNWGNuNWs0ZkxFSGJkNXBlRVJEUnNTdUc5Si1RWk1xdzBoUWRpWGpMUlR4ZWZNdw?oc=5",
+   "source": "해양안전",
+   "date": "2026-12-31T00:53:08.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "해수부, ‘AI가 항만 운영계획 제시’...4년간 최대 261억원 투입",
+   "press": "CWN",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkeFpia20tY0tYdTF2N21uVmpmVXJaMFg5Mk5mQ0d4VV9MYldBamdySlpkdnpOX0k5bTJRcC1QeElqTEU4Q0ZacFRJc0RMQ21GZHhXMDdzNXptT2pUVU5HRzJR?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-31T00:46:52.000Z",
+   "cat": "항만"
+  },
+  {
+   "title": "강풍 앞두고 어선이 어항 안쪽에 모이는 이유",
+   "press": "비건뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qdGRyemxqYjhzWWNWYkJIc0sxbUVSNzZ4Y3lpY1pkY0UxSzNKR3ZGak5MYmpSemtRWWNELWpya3FuQkl5VXJ0amNRTXFLUTJaeThmcEV2Tk5nSkVWMmI2ek11OUtNZw?oc=5",
+   "source": "낚시·어선",
+   "date": "2026-12-30T11:13:38.000Z",
+   "cat": "기상"
+  },
+  {
+   "title": "포항 형산강 마리나 '100억 혈세' 총체적 부실…감사원, 불법 준설·부실 시공 적발",
+   "press": "아이뉴스24",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJN0NMb2VMSmd1QzFTSS1SUm5hRXRMMDJzTG5zUXJHN3VwTTh2c1lLSVU0ckpEOWItbEN2OU40aHQ2Um96NUFLUlFmVQ?oc=5",
+   "source": "요트·마리나",
+   "date": "2026-12-30T10:53:28.000Z",
+   "cat": "산업"
+  },
+  {
+   "title": "남해해경청, 국내 선박에 해외 해커 해킹 의심 정황 조사",
+   "press": "국민일보",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByU0ZocFQ4SWdpMkpVeEkwSkNpWVUyQ1NqVVVuRXdIb0M5LTgycnNGT0xtcFc3THdnX0hlNjd6ZXo0ZjRfVmQ5TjM0RWd3WjhFeHJSLVQ4YWQ?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-30T09:40:39.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "여수해경, 해상 기상악화 예고에 연안사고 주의보…위험지역 통제 강화",
+   "press": "한국뉴스코리아",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mY19Nblg1MXhISzJqeGdfcTVFRU55TjhzbkRXdTBfM2p2dHBHZ282RVFVcVBLM1c1S05wMzZHZFJ0NnNHM09TSEo1N2lJRmpaYTFtZW1hRm1NOXNKYXZnQjRmaThlUQ?oc=5",
+   "source": "해양안전",
+   "date": "2026-12-30T08:58:05.000Z",
+   "cat": "기상"
+  },
+  {
+   "title": "부안해경, 낚싯배 불법행위 근절·안전 문화 정착",
+   "press": "전북금강일보",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaHdSMEQ4blZpWjlibVNMeXZ1X1RocHNQaG1VRDFVNG5sYno2NnBSaDBwZHdrV0tfQTNmTmk0UlgtVUhaQ1BockpQcTYtLXZSS05DRld3amFIeHVSNUtxaFJTT0xwU0VwRFdoVlJIRFJyZm1ES0llZFhnTFNCNnk5ZDM3WVQ0ZzE2U09GVnlJbkdQWGk0ek5qWnVzMW5TcWhCT294VlQxbVZrS2VmMVF0SjEyVGhQbHlaOXJGbnJuVEpPUQ?oc=5",
+   "source": "낚시·어선",
+   "date": "2026-12-30T08:51:00.000Z",
+   "cat": "안전"
+  },
+  {
+   "title": "1년 새 어선 6척 좌초된 울진 구산항…어민들 준설 촉구",
+   "press": "영남일보",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VdFo3b3VBbEluc3JYYmh2WlQwTFA0dDF1MzA5bGJzYmlyLXV1VGFoSWZ4THdsckI3Rjl4TTlyQ21yYlplMjNYSWprU09Oc1daTlYxdmJBR2I3ZzZmbGxEeV9OZjlLeTAwRmdB?oc=5",
+   "source": "낚시·어선",
+   "date": "2026-12-30T08:15:15.000Z",
+   "cat": "항만"
+  },
+  {
+   "title": "해양수산부, 70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행",
+   "press": "skedaily.com",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yd3F2V01Hdjg2ZWFyVFAtUU81a1NYbTNjSzlHeDdmSTd4MDlMVzRFM0hfZ2ZLM3RQNkE2cURMRzBtU3JCUTdkWWpwVnRDRFY1SGRKV3F4aXl3WmFrWTdyMC1NV215MXBxaVE?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-30T07:45:53.000Z",
+   "cat": "항만"
+  },
+  {
+   "title": "해상경정장 도입 국회서 본격 논의…해수부 소관 별도 법률 제정 제안",
+   "press": "해사신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBeFNHMDEwc0lLY0FNODRuZnBkcXlqeVlDMTdOMEpSZEdhYWNxakZ6aWNzemI3QUE1Qk85WU1HN0FGcEJEOGVYTnp3VVN4eDZxRkp4WEZINGZkX1lKblNkZVhLeHFIVWFqVWZn?oc=5",
+   "source": "해양정책",
+   "date": "2026-12-30T07:19:00.000Z",
+   "cat": "규정"
+  },
+  {
+   "title": "동해해경청, 새해 첫날 동해상 기상 악화 전망…원거리 조업어선 출항 자제 당부",
+   "press": "경북신문",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxZjhpcVBqeDdsM3IydDMySVAyWDZGWFRiaVk4eUI5RjhXN0pyZEU5RWNqR2JqanBpdDBvckVyYU8tbkdEZFYwX3VaWmFqeWlzakFJSURZdnI?oc=5",
+   "source": "낚시·어선",
+   "date": "2026-12-30T05:13:18.000Z",
+   "cat": "기상"
+  },
+  {
+   "title": "어선 위치 신호 끊기면 AI가 사고 위험 판단…수협, 특허 등록",
+   "press": "지이코노미",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ueGVUOW4zc0h6aWdWc2xMNlNWVnJZckM4SENRUFNnbVlUaUtXelBDNjZfZVJ6MTFZYnBfSVJhcHN1VTJqNS0zVXZFa2VWaGJQLS1za09fTXBYSTJFeTM5bHRzZjY?oc=5",
+   "source": "낚시·어선",
+   "date": "2026-12-30T03:37:52.000Z",
+   "cat": "안전"
+  },
   {
    "title": "람동 해역에서 조난당한 모터보트에서 선원 3명 구조",
    "press": "Laodong.vn",
@@ -440,121 +552,230 @@
    "source": "요트·마리나",
    "date": "2026-12-24T06:52:44.000Z",
    "cat": "규정"
-  },
-  {
-   "title": "동해어업관리단, '겨울철 어업 사고' 예방 위한 안전캠페인 진행",
-   "press": "파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvckVwOG5QN21US05NODJ6YUtYRzRtS0F1UFpxcG84NmEzU2oxQk8xcFZJTHlya0paZUZ5LW1QVDBYcVpWbHltbWVIMW44TE5yR2lCZXAwTkJXQQ?oc=5",
-   "source": "낚시·어선",
-   "date": "2026-12-24T00:58:22.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "[금주의 여주시] 여주시수상센터, 내년 남한강 딩기요트 세일링 교실 첫 운영 外",
-   "press": "중부일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXTE9sU21GZVZJVmJFMWJYem40OUtwNnpCTkpuU3RqaFdfaGsxdzdoZFhOV0xmNnRKeGJneVU0YXZaTFBfSE9CSlQ5RFlReGY1QTlOZl93VW11a0RkYlRoT1JSQWpGVkowS0pJSHhnbw?oc=5",
-   "source": "요트·마리나",
-   "date": "2026-12-24T00:53:35.000Z",
-   "cat": "산업"
-  },
-  {
-   "title": "자율운항 기자재, 개발 다음 관문은 ‘배 위의 검증’…선박 개조비 문턱 낮춘다",
-   "press": "전기신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tSGpEMUxKS2dQNnlkYkY1cWlrU0ZxVktsOUdhOEp0M3p2UDIydkMwcGhTanM0c1hudE5kdlBVbWh0WlIwb0RkOU4wanMxM09QSWw1eG5WdHI5M2tVa1lQai1XLXRtU1FhWWI1R9IBcEFVX3lxTFBwNjBSMVVkTjlpbldXeDJyTVRKb3pmYTA0Rm01T3FmdW8tYkJHZlRPbG9CcG9YMEkyMnJtaUdjMmlPaThXdkU4UllMTGxzeW14cWhsNDZqZ0NzWFFnY21fdldlUllfVVlnYWdmTUNra28?oc=5",
-   "source": "해양정책",
-   "date": "2026-12-24T00:19:33.000Z",
-   "cat": "규정"
-  },
-  {
-   "title": "인천 송도 워터프런트 2단계에 ‘마리나 MRO’ 용지 추가 반영 추진",
-   "press": "경인일보",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtdXJ4Z3pPXzRCVERRQzltSTJJaVhHRXBTZ3J3X1E0cTF2d3NTRkRvcVdFNEM2M1FjNDVIR0FaX0dTUGRfemhZYlhhdUFxNHd1T3c?oc=5",
-   "source": "요트·마리나",
-   "date": "2026-12-24T00:06:35.000Z",
-   "cat": "산업"
-  },
-  {
-   "title": "여수해경, 연말연시 해상 음주운항 특별단속 실시",
-   "press": "경기인터넷신문",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDcnI1MHJLNXRVUy1XdkdzRndILTJJZFlSUlMzdVF4YzJtdVJtRFIyTVFOZFdVR2RYcHVvVlcxSEt6d3EzeDFv?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-23T23:58:00.000Z",
-   "cat": "규정"
-  },
-  {
-   "title": "날씨｜성탄절 제주 바다 3.5m 파도…갯바위 고립 주의보",
-   "press": "OBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05T0xjZFU1YXpNY0ZONWtUSXdGLWdqYS1aUDhYd0lKTkItdk5wQnpWYXctRnliWTRIQlpzeURUQjdUdDdzMlZTbmg5Rzg4ajIwaThScWZReTZQVEtZbHU3Q2dGUFdLRGFQRmc?oc=5",
-   "source": "요트·마리나",
-   "date": "2026-12-23T14:57:29.000Z",
-   "cat": "기상"
-  },
-  {
-   "title": "동해해경, 해양경찰 최초 HAM 비상통신망 구축…재난 대비 첫 교신 성공",
-   "press": "http://www.reporternside.com/",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lX1hkcDRDQVdVWkZuU0k4WkFnNDZzVXY2RTc4a2phQ2R5Qmt4SDk0OUtGVVZHMlZZMlRRcmVsZHFuZkE3ZWM5VWJZQkFqMXJySFY5MXB3M2NoQWJoSTE2dm1DT1RxNExyWkFzSVNUY0x6UQ?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-23T10:40:36.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "해운시장 ‘해양 SMR 추진선박’ 급부상…해수부·원안위, 관련 안전규제 마련 맞손",
-   "press": "부산일보",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RMXBpQjZOTVdWcFY5OEtBX2xqcGp0dVhEMnVodjhOQTJJM01TZDdYUWxPcFZVSk9VaEN1VjJ2dVpDRVNXZTBzaFZFMllFRE5PRXZIU01RLV9JeXRrRWtGbkxXQUFvV0p5d3VuaVpIOU1rOUYw?oc=5",
-   "source": "해양정책",
-   "date": "2026-12-23T10:11:35.000Z",
-   "cat": "규정"
-  },
-  {
-   "title": "한국 바다서 일하는 외국인 선원 10명 중 7명…모국어로 해양사고 예방 배운다",
-   "press": "헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JanNvUHhqSFVFVTd6RlBFaUNqMDRUX3JmMndsQkVMcWp3WlUxck8xUFhMblYxMnV2VHF6LW9VWjFJRTk2cmZpNFNpaVljcnFuVmJNNnR3?oc=5",
-   "source": "해양안전",
-   "date": "2026-12-23T07:44:43.000Z",
-   "cat": "규정"
-  },
-  {
-   "title": "부안해경, 한국해상풍력·부안군과 동절기 어업인 해양안전 캠페인 전개",
-   "press": "일간투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mMmlYbHZWWmRIQ1ZBcThXbEtSSDM3M2VpaEV6cGVtaGRHQnZ1ODZSbEFwOWlvN2xZWTBCeW9EVVFfamM0WmJfcGJjdkpOYW5ySXJqM3NPTUVXZUFVTGEyUGNDN1dtLU9BU2cw?oc=5",
-   "source": "낚시·어선",
-   "date": "2026-12-23T07:39:36.000Z",
-   "cat": "안전"
-  },
-  {
-   "title": "선내기·선외기 엔진 직접 다룬다···케이워터운영관리, 통영서 마리나선박정비사 교육 마쳐",
-   "press": "이넷뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfNzMxbjVlcWEwbWpxTmZuUEp1SDZfNlpEWTBrdkxpTVFSYU9YYzQ4YlM4VE9xUHRDcHRyVUNLdDhqbk1nNm5CU2FQMDdkQmtoVldlMDg0eUcwTng4dldTWFFwN09BdXFpSVhOTNIBcEFVX3lxTFBYX3VPeXVidkdFWjRNckl0LVRTeTlUQ0NsSkU3dmJqN19UVFFHa25WUlk3M1RJTlBoRDRlNVhmZ01XRTBrSlNKR0pyZkRTazBfTUdkV01YYTRHQjdoVVFZeU1SdWxjNUk0Zy11VEFESEU?oc=5",
-   "source": "요트·마리나",
-   "date": "2026-12-23T07:12:26.000Z",
-   "cat": "산업"
-  },
-  {
-   "title": "제주해경 \"대조기 안전사고 위험예보제 주의보 발령\"",
-   "press": "뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EM3ZMNjlETlBhZ0V4bGw0NEVKU1RyTjRrTG9XSGJOSXNnOWhVc1lHajlxeXJ5eU5pc1FUVXRraU1HeDZyV1dsb1oxTzB0LWwx?oc=5",
-   "source": "요트·마리나",
-   "date": "2026-12-23T02:00:13.000Z",
-   "cat": "기상"
   }
  ],
  "wx": {
   "src": "KMA",
   "zones": [
    {
-    "kind": "풍랑예비",
+    "kind": "풍랑주의보",
     "reg": "남해동부바깥먼바다",
-    "tmEf": "202612310558"
+    "tmEf": "202612310800"
    },
    {
-    "kind": "풍랑예비",
+    "kind": "풍랑주의보",
     "reg": "제주도남동쪽바깥먼바다",
-    "tmEf": "202612310558"
+    "tmEf": "202612310800"
+   },
+   {
+    "kind": "풍랑주의보",
+    "reg": "제주도남서쪽바깥먼바다",
+    "tmEf": "202612310800"
    },
    {
     "kind": "풍랑예비",
-    "reg": "제주도남서쪽바깥먼바다",
-    "tmEf": "202612310558"
+    "reg": "울산앞바다",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "경북남부앞바다",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "경북북부앞바다",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "강원북부앞바다",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "강원중부앞바다",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "강원남부앞바다",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "서해남부북쪽안쪽먼바다",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "서해남부북쪽바깥먼바다",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "서해남부남쪽안쪽먼바다",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "서해남부남쪽바깥먼바다",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "서해중부북쪽안쪽먼바다",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "서해중부남쪽안쪽먼바다",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "제주도동부앞바다",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "제주도서부앞바다",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "동해남부남쪽안쪽먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "동해남부남쪽바깥먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "동해남부북쪽안쪽먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "동해남부북쪽바깥먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "동해중부안쪽먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "동해중부바깥먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "전북북부앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "전북남부앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "전남광주북부서해앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "전남광주중부서해앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "전남광주남부서해앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "인천·경기북부앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "인천·경기남부앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "충남북부앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "충남남부앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "부산앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "경남서부남해앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "경남중부남해앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "거제시동부앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "남해동부안쪽먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "남해동부중간먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "전남광주서부남해앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "전남광주동부남해앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "남해서부서쪽먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "남해서부동쪽먼바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "제주도북부앞바다",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "풍랑예비",
+    "reg": "제주도남부앞바다",
+    "tmEf": "202612312358"
    },
    {
     "kind": "풍랑예비",
@@ -627,10 +848,561 @@
     "kind": "건조주의보",
     "reg": "울진군평지",
     "tmEf": "202612271000"
+   },
+   {
+    "kind": "대설예비",
+    "reg": "연천군",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "대설예비",
+    "reg": "포천시",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "대설예비",
+    "reg": "가평군",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "대설예비",
+    "reg": "철원군",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "대설예비",
+    "reg": "화천군",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "대설예비",
+    "reg": "인제군산지",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "동해시평지",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "동해시산지",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "삼척시평지",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "삼척시산지",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "영주시",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "영덕군",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "포항시",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "영양군산지",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "봉화군산지",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "울진군평지",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "울진군산지",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "경주시중북부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "경주시동부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "경주시남부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "창원시",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "통영시",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "사천시",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "거제시",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "고성군",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "남해군",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "부산동부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "부산중부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "부산서부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "울산동부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "울산서부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "하동군남부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "산청군북부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "산청군서남부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "합천군서북부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "합천군남부",
+    "tmEf": "202701010558"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "백령도.대청도",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "흑산도.홍도",
+    "tmEf": "202612311758"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "안산시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "시흥시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "김포시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "강화군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "평택시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "화성시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "옹진군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "연평도.우도",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "아산시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "부여군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "청양군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "예산군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "태안군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "당진시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "서산시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "서천군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "보령(도서제외)",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "보령도서",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "홍성군동부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "홍성군서부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "고창군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "김제시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "정읍시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "부안군(위도면 제외)",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "부안위도면",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "군산시(옥도면 제외)",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "군산옥도면(어청도 제외)",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "군산어청도",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "울릉도.독도",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "제주도산지",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "추자도",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "제주시서부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "제주시북부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "제주시동부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "제주시중산간",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "서귀포시서부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "서귀포시남부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "서귀포시동부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "서귀포시중산간",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "인천영종",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "인천남부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "인천북부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "광주서부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "광주동부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "담양군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "장성군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "화순군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "보성군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "여수시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "광양시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "순천시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "장흥군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "강진군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "영암군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "함평군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "목포시",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "신안군(흑산면제외)",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "진도군",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "거문도.초도",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "영광군(낙월면 제외)",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "영광낙월면",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "나주시동남부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "나주시서북부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "구례군산간",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "고흥군북부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "고흥군남부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "해남군북부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "해남군남부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "완도군(여서도 제외)",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "완도군여서도",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "무안군북부",
+    "tmEf": "202612312358"
+   },
+   {
+    "kind": "강풍예비",
+    "reg": "무안군남부",
+    "tmEf": "202612312358"
    }
   ],
   "active": [
-   "풍랑예비: 남해동부바깥먼바다, 제주도남동쪽바깥먼바다, 제주도남서쪽바깥먼바다, 서해중부북쪽바깥먼바다, 서해중부남쪽바깥먼바다, 제주도남동쪽안쪽먼바다, 제주도남서쪽안쪽먼바다"
+   "풍랑주의보: 남해동부바깥먼바다, 제주도남동쪽바깥먼바다, 제주도남서쪽바깥먼바다",
+   "풍랑예비: 울산앞바다, 경북남부앞바다, 경북북부앞바다, 강원북부앞바다, 강원중부앞바다, 강원남부앞바다, 서해남부북쪽안쪽먼바다, 서해남부북쪽바깥먼바다, 서해남부남쪽안쪽먼바다, 서해남부남쪽바깥먼바다, 서해중부북쪽안쪽먼바다, 서해중부남쪽안쪽먼바다, 제주도동부앞바다, 제주도서부앞바다, 동해남부남쪽안쪽먼바다, 동해남부남쪽바깥먼바다, 동해남부북쪽안쪽먼바다, 동해남부북쪽바깥먼바다, 동해중부안쪽먼바다, 동해중부바깥먼바다, 전북북부앞바다, 전북남부앞바다, 전남광주북부서해앞바다, 전남광주중부서해앞바다, 전남광주남부서해앞바다, 인천·경기북부앞바다, 인천·경기남부앞바다, 충남북부앞바다, 충남남부앞바다, 부산앞바다, 경남서부남해앞바다, 경남중부남해앞바다, 거제시동부앞바다, 남해동부안쪽먼바다, 남해동부중간먼바다, 전남광주서부남해앞바다, 전남광주동부남해앞바다, 남해서부서쪽먼바다, 남해서부동쪽먼바다, 제주도북부앞바다, 제주도남부앞바다, 서해중부북쪽바깥먼바다, 서해중부남쪽바깥먼바다, 제주도남동쪽안쪽먼바다, 제주도남서쪽안쪽먼바다"
   ],
   "summary": ""
  }

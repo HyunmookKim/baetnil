@@ -1,0 +1,15 @@
+워크플로: collect-jp (jp) #15
+결과: success
+커밋: 932917e collect-jp
+시작: 2027-01-02T01:08:46Z · 끝: 2027-01-02T01:29:32Z
+주소: https://github.com/HyunmookKim/baetnil/actions/runs/53227426263
+
+── 작업: jp → success
+  1. Set up job → success
+  2. Run actions/checkout@v4 → success
+  3. Run actions/setup-node@v4 → success
+  4. Run node ../scripts/collect_jp.js → success
+  5. commit spots-jp.json → success
+  9. Post Run actions/setup-node@v4 → success
+  10. Post Run actions/checkout@v4 → success
+  11. Complete job → success
